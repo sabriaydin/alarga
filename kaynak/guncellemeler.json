@@ -16,7 +16,7 @@
   },
   {
     "no": "07", "baslik": "Toplama, üretim ve ilk üs", "tarih": "2026-12-30", "konu": "us", "durum": "var",
-    "ozet": "Limandan toplanan malzeme artık işe yarıyor: tezgâhta üretim yapılıyor, ahşap parçalarla kapalı bir üs kuruluyor.",
+    "ozet": "Toplanan malzeme artık işe yarıyor: tezgâhta üretim yapılıyor, ahşap parçalarla kapalı bir üs kuruluyor.",
     "metin": "Oyunun temel döngüsünün ilk yarısı oynanabilir durumdadır. Sandık, varil, palet ve panolar aranıyor, çıkan malzeme çantaya giriyor, tezgâhta işleniyor ve yapıya dönüşüyor. Ölen oyuncunun çantası düştüğü yerde kalıyor.",
     "maddeler": {
       "Eklendi": ["24 gözlü çanta, 30 gözlü sandık ve 14 eşya", "Beş üretim tarifi ve tezgâh", "Altı ahşap yapı parçası: temel, duvar, kapılı duvar, pencereli duvar, kapı ve tavan", "Yerleştirmeden önce yeşil veya kırmızı görünen saydam önizleme", "Sökülen parçadan malzemenin yarısını geri alma", "Gürültü: Gözcü adım, atış, çekiç ve kapı sesini duyup sesin geldiği yeri arıyor", "Düşme hasarı, ölüm ve 15 dakika yerde kalan çanta", "Dünya ve oyuncu kaydı"]

@@ -1,5 +1,5 @@
 baslik: Alarga
-aciklama: Alarga, insanların terk ettiği sisli bir limanda geçen birinci şahıs keşif ve üs kurma oyunudur. Makineler hâlâ çalışıyor, ancak artık kimseyi dinlemiyor.
+aciklama: Alarga, birinci şahıs bir açık dünya hayatta kalma oyunudur. Bölgeleri keşfet ve lootla, üssünü kur, canavarlarla ve kontrolden çıkmış makinelerle savaş.
 ozel: ust-ust
 bolum: index.html
 betik: noktalar isik liman makine
@@ -7,24 +7,32 @@ betik: noktalar isik liman makine
 <section class="acilis" aria-label="Alarga">
 <div class="sahne"><canvas class="liman" aria-hidden="true"></canvas><h1>Alarga</h1><canvas class="ucan" aria-hidden="true"></canvas></div>
 <div class="levha"><div class="kab">
-<p class="giris">İnsanlar limanı terk etti, makineler çalışmayı sürdürdü. Sisin içinde topla, üssünü kur ve geceye dayan.</p>
+<p class="giris">Açık dünya hayatta kalma oyunu. Bölgeleri keşfet, lootla, üssünü kur, canavarlarla ve kontrolden çıkmış makinelerle savaş.</p>
 <div class="dugmeler"><a class="dugme" href="oyun.html">Oyunu tanıyın</a><a class="dugme cizgili" href="indir.html">İndirme durumu</a></div>
 <div class="gosterge" hidden><output aria-live="off">Arıyor</output><span class="olcek" aria-hidden="true"><i></i></span><p>Gözcü ani hareketi fark eder. İmleci yavaş gezdirin.</p><button type="button" class="ses" aria-pressed="false">Sesi aç</button></div>
 </div></div>
 </section>
 
 <section class="bolum gunduz soz"><div class="sis"></div><div class="kab">
-<p class="buyuk pus">Liman bir sabah boşaldı. Yükleme robotları ertesi gün yine işe başladı.</p>
-<div class="yigin pus"><p class="giris">Alarga, sahilde ve terk edilmiş bir limanda geçen birinci şahıs keşif ve üs kurma oyunudur. Liman sistemi kontrolden çıkmıştır; onun gözünde sahadaki her insan, yerinde durmayan bir yüktür.</p><p><a href="oyun.html">Dünyayı ve kuralları okuyun</a></p></div>
+<p class="buyuk pus">Bölge bölge keşfet. Bulduğunu üssüne taşı. Peşine düşenle savaş.</p>
+<div class="yigin pus"><p class="giris">Alarga, birinci şahıs bir açık dünya hayatta kalma oyunudur. Oyuncu haritadaki bölgeleri gezer, bulduğu loot ile üssünü kurar, silahlarını güçlendirir, canavarlarla ve kontrolden çıkmış makinelerle savaşır.</p><p><a href="oyun.html">Dünyayı ve kuralları okuyun</a></p></div>
 </div></section>
+
+<section class="bolum gunduz" style="padding-top:0"><div class="kab"><h2>Birbirine bağlı bölgeler</h2><p class="giris ara">İlk haritada köy, orman, sahil, konteyner sahası ve liman yer alacak; ileride yeni haritalar eklenecek. Bölgeler arasında yükleme ekranı olmayacak. Uzaklaştıkça loot değerlenecek, düşmanlar güçlenecek.</p>
+<div class="tablo ara"><table><thead><tr><th>Bölge</th><th>Tehlike</th><th>Neden gidilir</th></tr></thead><tbody>
+<tr><th>Kıyı köyü</th><td>Düşük</td><td>Oyunun başladığı yer, ilk üs için uygun alan</td></tr>
+<tr><th>Orman, yollar ve sahil</th><td>Değişken</td><td>Bölgeleri birbirine bağlar</td></tr>
+<tr><th>Konteyner sahası</th><td>Orta</td><td>Loot dolu sokaklar, devriye gezen makineler</td></tr>
+<tr><th>Liman merkezi ve batık gemiler</th><td>Yüksek</td><td>En değerli loot, en büyük düşmanlar</td></tr></tbody></table></div>
+<p class="ara">Açık dünya haritası yapım aşamasındadır. Bugün oynanan alan, sistemlerin denendiği küçük bir rıhtımdır.</p></div></section>
 
 <section class="bolum gunduz dongu"><div class="kab"><h2>Bir seferin beş adımı</h2>
 <div class="ray"><ol>
-<li style="--n:0"><div class="konteyner k-mavi"><span>Keşfet</span></div><p>Sise gir. Işığı ve sesi oku, makineyi görmeden tanı.</p></li>
-<li style="--n:1"><div class="konteyner k-turuncu"><span>Topla</span></div><p>Sandıkları ara veya bir makineyi düşürüp parçalarını al.</p></li>
+<li style="--n:0"><div class="konteyner k-mavi"><span>Keşfet</span></div><p>Açık dünyada yeni bir bölgeye gir. Işığı ve sesi oku.</p></li>
+<li style="--n:1"><div class="konteyner k-turuncu"><span>Lootla</span></div><p>Sandıkları ara veya bir makineyi düşürüp parçalarını al.</p></li>
 <li style="--n:2"><div class="konteyner k-yesil"><span>Taşı</span></div><p>Üsse dön. Çantadaki her şey yolda kaybedilebilir.</p></li>
-<li style="--n:3"><div class="konteyner k-kirmizi"><span>Üret</span></div><p>Malzemeyi çiviye, duvara ve yeni donanıma çevir.</p></li>
-<li style="--n:4"><div class="konteyner k-gri"><span>Dayan</span></div><p>Gürültü makineleri çeker. Duvarların ne kadar sağlam olduğu o zaman anlaşılır.</p></li>
+<li style="--n:3"><div class="konteyner k-kirmizi"><span>Kur</span></div><p>Loot ile üssünü büyüt, mühimmatını ve donanımını üret.</p></li>
+<li style="--n:4"><div class="konteyner k-gri"><span>Savaş</span></div><p>Düşmanın zayıf noktasını bul, düşürdüğünü topla.</p></li>
 </ol></div></div></section>
 
 <section class="bolum gece"><div class="kab dosya" style="margin-top:0">
@@ -34,10 +42,10 @@ betik: noktalar isik liman makine
 <button type="button" aria-pressed="false" data-durum="bak" style="--r:#dfeaf2" data-bilgi="Beyaz: bir şey fark etti, durup bakıyor. Saklanmak için yaklaşık bir saniye vardır.">Fark etti</button>
 <button type="button" aria-pressed="false" data-durum="alarm" style="--r:#ff5a48" data-bilgi="Kırmızı: alarm. Oyuncuyu izler ve yakındaki diğer Gözcüleri çağırır.">Alarm</button></div>
 <p class="durum-bilgi" aria-live="polite">Kehribar: devriye geziyor ve arıyor. Işığın dışında kalınması yeterlidir.</p></div></div>
-<div class="yigin"><h2>Rengi oku, hayatta kal</h2><p class="giris">Makineler ne düşündüğünü ışığıyla belli eder. Gözcü'nün üç rengi, siste verilecek her kararın başlangıcıdır.</p><p>Vurulan parça gerçekten kopar ve makineyi değiştirir. Pervanesi kopan Gözcü yalpalar, gözü kopan kör uçar, anteni kopan yardım çağıramaz.</p><div class="dugmeler"><a class="dugme" href="makineler.html">Makine dosyalarını açın</a></div></div>
+<div class="yigin"><h2>Rengi oku, hayatta kal</h2><p class="giris">Kontrolden çıkmış makineler ne düşündüğünü ışığıyla belli eder. Gözcü'nün üç rengi, siste verilecek her kararın başlangıcıdır.</p><p>Vurulan parça gerçekten kopar ve makineyi değiştirir. Pervanesi kopan Gözcü yalpalar, gözü kopan kör uçar, anteni kopan yardım çağıramaz.</p><div class="dugmeler"><a class="dugme" href="makineler.html">Makine dosyalarını açın</a></div></div>
 </div></section>
 
-<section class="gun" aria-label="Limanda bir gün"><div class="gun-cam">
+<section class="gun" aria-label="Açık dünyada bir gün"><div class="gun-cam">
 [[i:forklift-sis-uzak|Gündüz hafif siste, konteyner sokağının ucunda bekleyen Forklift]]
 [[i:forklift-yogun-hucum|Yoğun siste yalnızca farları ve mavi ışığı seçilen Forklift]]
 [[i:forklift-gece-hucum|Gece sodyum lambalarının altında yaklaşan Forklift]]
@@ -48,10 +56,10 @@ betik: noktalar isik liman makine
 <article><h2>Gece, ışığı olan yaklaşır</h2><p>Sisli geceler en tehlikeli ve en kazançlı anlar olarak tasarlandı. Karanlıkta önce mavi ışık, sonra farlar, en son gövde seçilir.</p></article>
 </div></div></div></section>
 
-<section class="bolum gunduz"><div class="kab yigin"><h2>Limandan sökülen her şey üsse girer</h2><p class="giris">Tahta duvara, hurda çiviye, Gözcü'nün pervanesi yeniden hurdaya dönüşür. Parçalar hazır noktalarla birleşir, eşyalar istenen yere konur.</p>
+<section class="bolum gunduz"><div class="kab yigin"><h2>Kendi üssünü kur</h2><p class="giris">Tahta duvara, hurda çiviye, Gözcü'nün pervanesi yeniden hurdaya dönüşür. Parçalar hazır noktalarla birleşir, eşyalar istenen yere konur.</p>
 <div class="mozaik ara">[[r:asama3-insa-dis|Konteynerlerin arasında kurulmuş ahşap üs|Konteyner sokağında kapalı bir üs]][[r:asama3-insa-gece|Gece, uzaktaki lambanın ışığında ahşap üs|Aynı üs, gece]]</div>
 <div class="dugmeler"><a class="dugme" href="rehber/insa.html">Üs kurma rehberi</a></div></div></section>
 
 <section class="bolum gunduz" style="padding-top:0"><div class="kab"><h2>Son gelişmeler</h2><div class="ara">[[son]]</div><p class="ara"><a href="guncellemeler.html">Bütün güncelleme notları</a></p></div></section>
 
-<section class="tam">[[i:rihtim-gece-sokak|Gece sodyum lambalarının aydınlattığı sisli konteyner sokağı]]<div class="kab yigin"><h2>Liman henüz kapalı</h2><p class="giris">Alarga geliştiriliyor. Herkese açık ilk sürüm hazır olduğunda indirme sayfasında duyurulacak.</p><div class="dugmeler"><a class="dugme" href="indir.html">İndirme sayfası</a><a class="dugme cizgili" href="rehber/index.html">Rehberleri okuyun</a></div></div></section>
+<section class="tam">[[i:rihtim-gece-sokak|Gece sodyum lambalarının aydınlattığı sisli konteyner sokağı]]<div class="kab yigin"><h2>Henüz yayımlanmadı</h2><p class="giris">Alarga geliştiriliyor. Herkese açık ilk sürüm hazır olduğunda indirme sayfasında duyurulacak.</p><div class="dugmeler"><a class="dugme" href="indir.html">İndirme sayfası</a><a class="dugme cizgili" href="rehber/index.html">Rehberleri okuyun</a></div></div></section>

@@ -13,7 +13,7 @@ KONU = dict(makine='Makineler', us='Üs ve üretim', silah='Silahlar', dunya='D�
 DURUM = dict(var='Oyunda', surer='Üzerinde çalışılıyor', plan='Planlanıyor')
 
 REHBER = [
-    ('baslangic', 'İlk adımlar', 'Limana ilk iniş, ilk malzeme ve ilk kapalı üs için izlenecek sıra.', 'asama3-insa-dis'),
+    ('baslangic', 'İlk adımlar', 'İlk keşif, ilk loot ve ilk kapalı üs için izlenecek sıra.', 'asama3-insa-dis'),
     ('kontroller', 'Kontroller', 'Bütün tuşlar, tuş takımı üzerinde.', 'silah-kurma'),
     ('gozcu', 'Gözcü’den korunmak', 'Işığının anlamı, görüşü, zayıf noktaları ve izini kaybettirme yolları.', 'gozcu-sis-3-alarm'),
     ('gurultu', 'Gürültü', 'Hangi hareket kaç metreden duyulur ve duvar neyi değiştirir.', 'silah-kosu'),
@@ -110,7 +110,7 @@ def sayfa(dosya, meta, govde):
         return f'<a href="{kok}{ad}"{f" class={chr(34)}{sinif}{chr(34)}" if sinif else ""}' + (' aria-current="page"' if etkin == ad else '') + f'>{metin}</a>'
     menu = bag('oyun.html', 'Oyun') + bag('makineler.html', 'Makineler') + bag('rehber/index.html', 'Rehber') + bag('guncellemeler.html', 'Güncellemeler') + bag('indir.html', 'İndir', 'dugme')
     adres = SITE + ('' if dosya == 'index.html' else dosya.replace('index.html', ''))
-    tam = 'Alarga: Sisli limanda hayatta kalma oyunu' if dosya == 'index.html' else f'{baslik} | Alarga'
+    tam = 'Alarga: Açık dünya hayatta kalma oyunu' if dosya == 'index.html' else f'{baslik} | Alarga'
 
     def degistir(m):
         t, _, a = m.group(1).partition(':')
@@ -162,7 +162,7 @@ def sayfa(dosya, meta, govde):
 <main id="icerik">
 {govde.strip()}
 </main>
-<footer class="alt"><div class="kab"><div class="yigin"><a class="marka" href="{kok}index.html">Alarga</a><p>Denizcilikte “açıkta, uzakta dur” anlamına gelir. Terk edilmiş limanda ise bir uyarıdır.</p></div>
+<footer class="alt"><div class="kab"><div class="yigin"><a class="marka" href="{kok}index.html">Alarga</a><p>Açık dünya hayatta kalma oyunu. Keşfet, lootla, üssünü kur, canavarlarla savaş.</p></div>
 <ul><li><a href="{kok}oyun.html">Oyun hakkında</a></li><li><a href="{kok}makineler.html">Makineler</a></li><li><a href="{kok}guncellemeler.html">Güncelleme notları</a></li><li><a href="{kok}indir.html">İndir</a></li></ul>
 <ul><li><a href="{kok}rehber/baslangic.html">İlk adımlar</a></li><li><a href="{kok}rehber/kontroller.html">Kontroller</a></li><li><a href="{kok}rehber/insa.html">Üs kurmak</a></li><li><a href="{kok}rehber/index.html">Bütün rehberler</a></li></ul>
 <p class="ince">Alarga geliştirme aşamasındadır. Görüntüler geliştirme sürümünden alınmıştır, içerik ve sayısal değerler değişebilir. Bu site çerez kullanmaz ve ziyaretçi bilgisi toplamaz.</p></div></footer>

@@ -16,6 +16,8 @@ python kaynak/uret.py
 
 **Sayfa metni değiştirmek:** `kaynak/sayfalar/` içindeki ilgili dosya değiştirilir ve site yeniden üretilir.
 
+Üretim sırasında `sitemap.xml`, `robots.txt`, `site.webmanifest` ve haber akışı (`guncellemeler.xml`) da kendiliğinden yenilenir.
+
 ## İçerik
 
 Görüntüler, sesler, simgeler ve başlık yazı tipi oyunun kendi içeriğinden üretilmiştir. Başka bir oyunun veya markanın içeriği kullanılmamıştır.

@@ -203,7 +203,7 @@ void main(){
     boyut();
     sahne.classList.add('canli');
     gosterge.hidden = sakin;
-    if (matchMedia('(hover: none)').matches) gosterge.querySelector('p').textContent = 'Gözcü ani hareketi fark eder. Parmağınızı limanda yavaş gezdirin.';
+    if (matchMedia('(hover: none)').matches) gosterge.querySelector('p').textContent = 'Gözcü ani hareketi fark eder. Parmağını sahnede yavaş gezdir.';
     new ResizeObserver(() => { boyut(); if (sakin) goster(); }).observe(sahne);
     new IntersectionObserver(l => {
       gorunur = l[0].isIntersecting;

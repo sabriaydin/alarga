@@ -366,15 +366,18 @@ details p { padding-bottom: 1.3rem; color: var(--yazi2); }
 
 /* ---------- Alt bölüm ---------- */
 .alt { background: #0a0f15; color: #a3afb6; position: relative; overflow: hidden; }
-.alt .kab { padding-block: 3.5rem 2.5rem; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem; }
+.alt .kab { padding-block: 3.5rem 2.5rem; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2.5rem; }
 .alt .marka { color: #e9e6db; font-size: 2.4rem; }
 .alt ul { list-style: none; }
 .alt li a { color: #cfd3cd; text-decoration: none; display: inline-block; padding: .4rem 0; }
 .alt li a:hover { text-decoration: underline; }
 .alt .ince { grid-column: 1 / -1; border-top: 1px solid #22303d; padding-top: 1.4rem; font-size: .95rem; max-width: none; padding-right: 6rem; }
-@media (max-width: 700px) { .alt .kab { grid-template-columns: 1fr 1fr; } .alt .kab > :first-child { grid-column: 1 / -1; } }
+@media (max-width: 860px) { .alt .kab { grid-template-columns: 1fr 1fr; } .alt .kab > :first-child { grid-column: 1 / -1; } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Yazdırma ---------- */
+@media print { .ust, .alt, .saat, .sis, .sonraki, .belge > aside, .dugmeler { display: none !important; } body { background: #fff; color: #000; } .belge { display: block; } }

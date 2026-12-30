@@ -108,7 +108,7 @@ def sayfa(dosya, meta, govde):
 
     def bag(ad, metin, sinif=''):
         return f'<a href="{kok}{ad}"{f" class={chr(34)}{sinif}{chr(34)}" if sinif else ""}' + (' aria-current="page"' if etkin == ad else '') + f'>{metin}</a>'
-    menu = bag('oyun.html', 'Oyun') + bag('makineler.html', 'Makineler') + bag('rehber/index.html', 'Rehber') + bag('guncellemeler.html', 'Güncellemeler') + bag('indir.html', 'İndir', 'dugme')
+    menu = bag('oyun.html', 'Oyun') + bag('makineler.html', 'Makineler') + bag('rehber/index.html', 'Rehber') + bag('galeri.html', 'Görseller') + bag('guncellemeler.html', 'Güncellemeler') + bag('indir.html', 'İndir', 'dugme')
     adres = SITE + ('' if dosya == 'index.html' else dosya.replace('index.html', ''))
     tam = 'Alarga: Açık dünya hayatta kalma oyunu' if dosya == 'index.html' else f'{baslik} | Alarga'
 
@@ -131,6 +131,16 @@ def sayfa(dosya, meta, govde):
         alt = (f'<a href="{REHBER[i - 1][0]}.html">Önceki: {REHBER[i - 1][1]}</a>' if i else '<span></span>') + (f'<a href="{REHBER[i + 1][0]}.html">Sonraki: {REHBER[i + 1][1]}</a>' if i + 1 < len(REHBER) else '')
         govde = (f'<header class="bas">{img(REHBER[i][3], "", kok, "100vw", True)}<div class="sis"></div><div class="kab"><h1>{E(REHBER[i][1])}</h1><p class="giris">{E(REHBER[i][2])}</p></div></header>'
                  f'<div class="bolum"><div class="kab belge"><aside><nav aria-label="Rehberler">{yan}</nav></aside><article>{govde}<nav class="sonraki" aria-label="Rehberler arasında geçiş">{alt}</nav></article></div></div>')
+    veri = ''
+    if dosya == 'index.html':
+        veri = {'@context': 'https://schema.org', '@type': 'VideoGame', 'name': 'Alarga', 'url': SITE, 'description': meta['aciklama'], 'image': SITE + 'gorsel/paylasim.jpg', 'genre': ['Açık dünya', 'Hayatta kalma', 'Üs kurma'],
+                'gamePlatform': 'PC', 'operatingSystem': 'Windows', 'applicationCategory': 'Game', 'playMode': ['SinglePlayer', 'CoOp'], 'inLanguage': 'tr', 'creativeWorkStatus': 'Geliştirme aşamasında'}
+    elif dosya.startswith('rehber/') and dosya != 'rehber/index.html':
+        veri = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': n, 'name': a, 'item': u} for n, (a, u) in enumerate([('Alarga', SITE), ('Rehber', SITE + 'rehber/'), (baslik, adres)], 1)]}
+    if veri:
+        veri = '<script type="application/ld+json">' + json.dumps(veri, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
+    if ustte:
+        veri += f'<link rel="preload" href="{kok}gorsel/ekran/rihtim-giris.webp" as="image" type="image/webp">\n'
     betik = ''.join(f'<script src="{kok}betik/{b}.js" defer></script>' for b in meta.get('betik', '').split() + ['ortak'])
     s = f'''<!DOCTYPE html>
 <html lang="tr">
@@ -139,7 +149,7 @@ def sayfa(dosya, meta, govde):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(tam)}</title>
 <meta name="description" content="{E(meta['aciklama'])}">
-<link rel="canonical" href="{adres}">
+{'<meta name="robots" content="noindex">' if dosya == '404.html' else f'<link rel="canonical" href="{adres}">'}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Alarga">
@@ -149,13 +159,17 @@ def sayfa(dosya, meta, govde):
 <meta property="og:image" content="{SITE}gorsel/paylasim.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sisli konteyner sokağının zeminine boyanmış ALARGA yazısı">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{'#0c121a' if vakit == 'gece' or ustte else '#cdd1ce'}">
 <link rel="icon" href="{kok}gorsel/simge-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="{kok}gorsel/simge-180.png">
+<link rel="manifest" href="{kok}site.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="Alarga güncelleme notları" href="{kok}guncellemeler.xml">
 <link rel="preload" href="{kok}yazi/AlargaSablon.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="{kok}stil/site.css">
-</head>
+<noscript><style>.menu-ac,.saat,.suzgec,.doner{{display:none!important}}@media(max-width:860px){{.ust{{position:static}}.ust .kab{{flex-wrap:wrap}}.ust nav{{position:static;height:auto;visibility:visible;opacity:1;flex:1 0 100%}}}}</style></noscript>
+{veri}</head>
 <body class="{vakit}">
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust{' ust-ust' if ustte else ''}"><div class="kab"><a class="marka" href="{kok}index.html" aria-label="Alarga ana sayfa">Alarga</a><button type="button" class="menu-ac" aria-expanded="false" aria-controls="menu">Menü</button><nav id="menu" aria-label="Ana menü">{menu}</nav></div></header>
@@ -163,14 +177,17 @@ def sayfa(dosya, meta, govde):
 {govde.strip()}
 </main>
 <footer class="alt"><div class="kab"><div class="yigin"><a class="marka" href="{kok}index.html">Alarga</a><p>Açık dünya hayatta kalma oyunu. Keşfet, lootla, üssünü kur, canavarlarla savaş.</p></div>
-<ul><li><a href="{kok}oyun.html">Oyun hakkında</a></li><li><a href="{kok}makineler.html">Makineler</a></li><li><a href="{kok}guncellemeler.html">Güncelleme notları</a></li><li><a href="{kok}indir.html">İndir</a></li></ul>
+<ul><li><a href="{kok}oyun.html">Oyun hakkında</a></li><li><a href="{kok}makineler.html">Makineler</a></li><li><a href="{kok}galeri.html">Görseller</a></li><li><a href="{kok}guncellemeler.html">Güncelleme notları</a></li><li><a href="{kok}indir.html">İndir</a></li></ul>
 <ul><li><a href="{kok}rehber/baslangic.html">İlk adımlar</a></li><li><a href="{kok}rehber/kontroller.html">Kontroller</a></li><li><a href="{kok}rehber/insa.html">Üs kurmak</a></li><li><a href="{kok}rehber/index.html">Bütün rehberler</a></li></ul>
-<p class="ince">Alarga geliştirme aşamasındadır. Görüntüler geliştirme sürümünden alınmıştır, içerik ve sayısal değerler değişebilir. Bu site çerez kullanmaz ve ziyaretçi bilgisi toplamaz.</p></div></footer>
+<ul><li><a href="https://github.com/sabriaydin/alarga/issues">Hata veya öneri bildir</a></li><li><a href="{kok}guncellemeler.xml">Haber akışı (Atom)</a></li><li><a href="{kok}yasal.html">Gizlilik ve telif</a></li></ul>
+<p class="ince">Alarga geliştirme aşamasındadır. Görüntüler geliştirme sürümünden alınmıştır, içerik ve sayısal değerler değişebilir. Bu site çerez kullanmaz.<br>© 2026 Alarga. Bütün hakları saklıdır.</p></div></footer>
 {SAAT}
 {betik}
 </body>
 </html>
 '''
+    # Kesme işareti her yerde aynı biçimde yazılır
+    s = re.sub(r"(?<=\w)(?:'|&#x27;)(?=[a-zçğıöşü])", '’', s)
     yol = os.path.join(C, *dosya.split('/'))
     os.makedirs(os.path.dirname(yol), exist_ok=True)
     open(yol, 'w', encoding='utf-8', newline='\n').write(s)
@@ -187,6 +204,12 @@ for k, _, fs in os.walk(P):
         if ad != '404.html':
             adresler.append(a)
 open(os.path.join(C, 'sitemap.xml'), 'w', encoding='utf-8', newline='\n').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{a}</loc></url>\n' for a in sorted(adresler)) + '</urlset>\n')
+akis = f'<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="tr">\n<title>Alarga güncelleme notları</title>\n<id>{SITE}guncellemeler.html</id>\n<link href="{SITE}guncellemeler.html"/>\n<link rel="self" href="{SITE}guncellemeler.xml"/>\n<updated>{max(n["tarih"] for n in NOTLAR)}T12:00:00+03:00</updated>\n<author><name>Alarga</name></author>\n'
+for n in NOTLAR:
+    u = f'{SITE}guncellemeler.html#not-{n["no"]}'
+    akis += f'<entry><title>{E(n["baslik"])}</title><id>{u}</id><link href="{u}"/><updated>{n["tarih"]}T12:00:00+03:00</updated><summary>{E(n["ozet"])}</summary></entry>\n'
+open(os.path.join(C, 'guncellemeler.xml'), 'w', encoding='utf-8', newline='\n').write(akis + '</feed>\n')
+json.dump({'name': 'Alarga', 'short_name': 'Alarga', 'lang': 'tr', 'start_url': './', 'display': 'browser', 'background_color': '#0c121a', 'theme_color': '#0c121a', 'icons': [{'src': f'gorsel/simge-{b}.png', 'sizes': f'{b}x{b}', 'type': 'image/png'} for b in (192, 512)]}, open(os.path.join(C, 'site.webmanifest'), 'w', encoding='utf-8'), ensure_ascii=False)
 open(os.path.join(C, 'robots.txt'), 'w', newline='\n').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n')
 open(os.path.join(C, '.nojekyll'), 'w').close()
 print(len(adresler) + 1, 'sayfa üretildi')

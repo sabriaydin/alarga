@@ -1,11 +1,26 @@
 [
   {
+    "no": "10", "baslik": "Boru tüfek", "tarih": "2026-12-30", "konu": "silah", "durum": "surer",
+    "ozet": "İkinci silah: Forklift parçalarından yapılan, çift namlulu bir tüfek. Yakında güçlü, uzakta zayıf, sesi çok yüksek.",
+    "metin": "Tüfeğin namlusu kırılır ve iki fişek elle yerleştirilir. Her atışta dokuz saçma çıkar. Sesi 45 metreden duyulduğu için çevredeki makineleri çeker.",
+    "maddeler": {
+      "Eklendi": ["Boru tüfek: modeli, doldurma ve atış hareketleri, sesleri, dumanı ve isabet izleri", "1 ve 2 tuşlarıyla veya tekerlekle silah değiştirme", "Tezgâhta boru tüfek ve fişek tarifi, sandıklarda fişek", "Çelik levha ve hidrolik koldan hurda elde etme", "Her silahın kendine özgü duyulma uzaklığı"],
+      "Sürüyor": ["Tüfeğin görünümü ve gücü denenmektedir, değerleri değişebilir."]
+    },
+    "gorseller": [
+      ["tufek-ates", "Konteyner sokağında ateşlenen boru tüfek", "Atış"],
+      ["tufek-gece", "Gece sodyum lambalarının altında ateşlenen boru tüfek", "Gece atışı"],
+      ["tufek-doldur", "Namlusu kırılmış boru tüfeğe iki fişek yerleştiren eldivenli el", "Doldurma"],
+      ["tufek-nisan", "Nişan alınmış boru tüfek", "Nişan alırken"]
+    ]
+  },
+  {
     "no": "09", "baslik": "Forklift çalışıyor", "tarih": "2026-12-30", "konu": "makine", "durum": "var",
     "ozet": "Forklift artık devriye geziyor, korna çalıp hücum ediyor ve ahşap duvarları deliyor.",
     "metin": "Forklift ağırlığını hissettirir: Hızlanması zaman alır, sert dönüşte savrulur, hızla konteynere çarparsa sersemler. Sırtındaki kapak kopunca batarya açıkta kalır, batarya kopunca makine durur.",
     "maddeler": {
       "Eklendi": ["Devriye, fark etme, kornayla başlayan hücum, yakından çatal vuruşu ve arama", "Kopabilen 16 parça: kollar, çatallar, bacaklar, baş, kuyruk, batarya, ışıklar ve zırh", "Hasar alan, kırılan ve yıkılan ahşap yapı parçaları", "Yıkılan sandığın içindekilerin çanta olarak yere düşmesi", "Üç yeni malzeme: güç bataryası, hidrolik kol ve çelik levha"],
-      "Sürüyor": ["Yeni malzemelerin henüz bir tarifi yoktur.", "Hasarlı yapı parçaları henüz onarılamaz."]
+      "Sürüyor": ["Hasarlı yapı parçaları henüz onarılamaz."]
     },
     "gorseller": [
       ["forklift-oyun-hucum", "Forklift, farları yanık hâlde konteyner sokağında oyuncuya doğru hücum ediyor", "Hücum"],

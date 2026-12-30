@@ -6,10 +6,10 @@
     const B = {
       KeyW: 'İleri yürümek. Merdivende yukarı çıkmak.', KeyA: 'Sola yürümek.', KeyS: 'Geri yürümek. Geriye gitmek ileri gitmekten yavaştır.', KeyD: 'Sağa yürümek.',
       ShiftLeft: 'Basılı tutunca koşmak. İnşa ederken eşyayı hizalar. Koşu 12 metreden duyulur.', ControlLeft: 'Eğilmek. Eğilerek yürümek ses çıkarmaz.', Space: 'Zıplamak.',
-      KeyE: 'Kullanmak ve almak. Sandık, varil ve palet aramak için basılı tutulur.', KeyR: 'Şarjör değiştirmek. İnşa kipinde parçayı döndürmek.', Tab: 'Çantayı açmak ve kapatmak.', KeyB: 'İnşa kipini açmak ve kapatmak.', KeyX: 'İnşa kipinde bakılan parçayı sökmek. 1,2 saniye basılı tutulur.',
+      KeyE: 'Kullanmak ve almak. Sandık, varil ve palet aramak için basılı tutulur.', KeyR: 'Silahı doldurmak. İnşa kipinde parçayı döndürmek.', Tab: 'Çantayı açmak ve kapatmak.', KeyB: 'İnşa kipini açmak ve kapatmak.', KeyX: 'İnşa kipinde bakılan parçayı sökmek. 1,2 saniye basılı tutulur.',
       F2: 'Arkadaş davet listesini açmak.', F3: 'Oyundayken gelen daveti kabul etmek.', F4: 'Oyundayken gelen daveti reddetmek.', Escape: 'İmleci serbest bırakmak, açık pencereyi kapatmak.'
     };
-    ['Temel', 'Duvar', 'Kapılı duvar', 'Pencereli duvar', 'Kapı', 'Tavan', 'Sandık', 'Tezgâh'].forEach((a, i) => { B['Digit' + (i + 1)] = `İnşa kipinde ${a.toLocaleLowerCase('tr')} seçmek.`; });
+    ['Temel', 'Duvar', 'Kapılı duvar', 'Pencereli duvar', 'Kapı', 'Tavan', 'Sandık', 'Tezgâh'].forEach((a, i) => { B['Digit' + (i + 1)] = ['Çivi tabancasını ele almak. ', 'Boru tüfeği ele almak. '][i] ?? ''; B['Digit' + (i + 1)] += `İnşa kipinde ${a.toLocaleLowerCase('tr')} seçmek.`; });
     const S = [
       ['Escape:Esc', 'F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8'],
       ['Digit1:1', 'Digit2:2', 'Digit3:3', 'Digit4:4', 'Digit5:5', 'Digit6:6', 'Digit7:7', 'Digit8:8', 'Digit9:9', 'Digit0:0'],
@@ -36,11 +36,11 @@
     addEventListener('keydown', e => { if (dugme[e.code] && !e.repeat && !['Tab', 'Space', 'F3'].includes(e.code)) goster(e.code); });
   }
 
-  // Gürültü halkaları: 12,5 birim 1 metredir
+  // Gürültü halkaları: 15 metreye kadar 12,5 birim 1 metredir, daha uzun seslerde ölçek üçte bire iner
   const h = document.getElementById('halkalar');
   if (h) {
-    const ds = [...h.querySelectorAll('[data-m]')], dis = h.querySelector('.dis'), ic = h.querySelector('.ic');
-    const sec = b => { ds.forEach(x => x.setAttribute('aria-pressed', x === b)); const r = b.dataset.m * 12.5; for (const [c, v] of [[dis, r], [ic, r * .6]]) { c.setAttribute('r', v); c.style.r = v + 'px'; } };
+    const ds = [...h.querySelectorAll('[data-m]')], dis = h.querySelector('.dis'), ic = h.querySelector('.ic'), yazi = [...h.querySelectorAll('.olcek-yazi text')];
+    const sec = b => { ds.forEach(x => x.setAttribute('aria-pressed', x === b)); const k = b.dataset.m > 15 ? 3 : 1, r = b.dataset.m * 12.5 / k; yazi.forEach((y, i) => { y.textContent = `${(i + 1) * 5 * k} m`; }); for (const [c, v] of [[dis, r], [ic, r * .6]]) { c.setAttribute('r', v); c.style.r = v + 'px'; } };
     ds.forEach(b => b.addEventListener('click', () => sec(b)));
     sec(ds.find(b => b.getAttribute('aria-pressed') === 'true'));
   }

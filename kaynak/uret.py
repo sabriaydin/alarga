@@ -16,8 +16,10 @@ REHBER = [
     ('baslangic', 'İlk adımlar', 'İlk keşif, ilk loot ve ilk kapalı üs için izlenecek sıra.', 'asama3-insa-dis'),
     ('kontroller', 'Kontroller', 'Bütün tuşlar, tuş takımı üzerinde.', 'silah-kurma'),
     ('gozcu', 'Gözcü’den korunmak', 'Işığının anlamı, görüşü, zayıf noktaları ve izini kaybettirme yolları.', 'gozcu-sis-3-alarm'),
+    ('forklift', 'Forklift’ten korunmak', 'Hücumundan kaçmak, sersemletmek ve bataryasını koparmak.', 'forklift-oyun-hucum'),
+    ('silahlar', 'Silahlar', 'Çivi tabancası ile boru tüfeğin farkı ve tüfeğin yapımı.', 'tufek-ates'),
     ('gurultu', 'Gürültü', 'Hangi hareket kaç metreden duyulur ve duvar neyi değiştirir.', 'silah-kosu'),
-    ('uretim', 'Toplama ve üretim', 'Neyin nereden çıktığı, beş tarif ve sökülen makine parçalarının kullanımı.', 'asama3-esya-us'),
+    ('uretim', 'Toplama ve üretim', 'Neyin nereden çıktığı, dokuz tarif ve sökülen makine parçalarının kullanımı.', 'asama3-esya-us'),
     ('insa', 'Üs kurmak', 'Yapı parçaları, yerleştirme kuralları ve malzeme hesaplayıcı.', 'asama3-insa-onizleme'),
     ('ortak-oyun', 'Ortak oyun', 'Arkadaşlarla aynı dünyada oynamak ve bugünkü sınırlar.', 'asama3-insa-gece'),
 ]
@@ -141,6 +143,11 @@ def sayfa(dosya, meta, govde):
         veri = '<script type="application/ld+json">' + json.dumps(veri, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
     if ustte:
         veri += f'<link rel="preload" href="{kok}gorsel/ekran/rihtim-giris.webp" as="image" type="image/webp">\n'
+    # Paylaşım görüntüsü: sayfanın başlık görüntüsünün JPEG kopyası varsa o, yoksa ortak görüntü
+    ilk = re.search(r'gorsel/ekran/([\w-]+?)(?:-k)?\.webp', govde)
+    pay = f'gorsel/paylasim/{ilk.group(1)}.jpg' if ilk and dosya not in ('index.html', '404.html') else ''
+    ortak = not pay or not os.path.exists(os.path.join(C, *pay.split('/')))
+    pay = 'gorsel/paylasim.jpg' if ortak else pay
     betik = ''.join(f'<script src="{kok}betik/{b}.js" defer></script>' for b in meta.get('betik', '').split() + ['ortak'])
     s = f'''<!DOCTYPE html>
 <html lang="tr">
@@ -156,10 +163,10 @@ def sayfa(dosya, meta, govde):
 <meta property="og:title" content="{E(tam)}">
 <meta property="og:description" content="{E(meta['aciklama'])}">
 <meta property="og:url" content="{adres}">
-<meta property="og:image" content="{SITE}gorsel/paylasim.jpg">
+<meta property="og:image" content="{SITE}{pay}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Sisli konteyner sokağının zeminine boyanmış ALARGA yazısı">
+<meta property="og:image:alt" content="{'Konteyner sokağının zeminine boyanmış ALARGA yazısı' if ortak else E(baslik) + ' sayfasının oyun içi görüntüsü'}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{'#0c121a' if vakit == 'gece' or ustte else '#cdd1ce'}">
 <link rel="icon" href="{kok}gorsel/simge-192.png" sizes="192x192">
@@ -178,7 +185,7 @@ def sayfa(dosya, meta, govde):
 </main>
 <footer class="alt"><div class="kab"><div class="yigin"><a class="marka" href="{kok}index.html">Alarga</a><p>Açık dünya hayatta kalma oyunu. Keşfet, lootla, üssünü kur, canavarlarla savaş.</p></div>
 <ul><li><a href="{kok}oyun.html">Oyun hakkında</a></li><li><a href="{kok}makineler.html">Makineler</a></li><li><a href="{kok}galeri.html">Görseller</a></li><li><a href="{kok}guncellemeler.html">Güncelleme notları</a></li><li><a href="{kok}indir.html">İndir</a></li></ul>
-<ul><li><a href="{kok}rehber/baslangic.html">İlk adımlar</a></li><li><a href="{kok}rehber/kontroller.html">Kontroller</a></li><li><a href="{kok}rehber/insa.html">Üs kurmak</a></li><li><a href="{kok}rehber/index.html">Bütün rehberler</a></li></ul>
+<ul><li><a href="{kok}rehber/baslangic.html">İlk adımlar</a></li><li><a href="{kok}rehber/kontroller.html">Kontroller</a></li><li><a href="{kok}rehber/silahlar.html">Silahlar</a></li><li><a href="{kok}rehber/insa.html">Üs kurmak</a></li><li><a href="{kok}rehber/index.html">Bütün rehberler</a></li></ul>
 <ul><li><a href="https://github.com/sabriaydin/alarga/issues">Hata veya öneri bildir</a></li><li><a href="{kok}guncellemeler.xml">Haber akışı (Atom)</a></li><li><a href="{kok}yasal.html">Gizlilik ve telif</a></li></ul>
 <p class="ince">Alarga geliştirme aşamasındadır. Görüntüler geliştirme sürümünden alınmıştır, içerik ve sayısal değerler değişebilir. Bu site çerez kullanmaz.<br>© 2026 Alarga. Bütün hakları saklıdır.</p></div></footer>
 {SAAT}

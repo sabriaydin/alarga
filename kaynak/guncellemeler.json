@@ -1,0 +1,110 @@
+[
+  {
+    "no": "08", "baslik": "Forklift'in görünümü", "tarih": "2026-12-30", "konu": "makine", "durum": "surer",
+    "ozet": "Limanın ağır işçisi ortaya çıktı: tekerlek ayaklı, çatal kollu, 1,4 tonluk bir yük robotu.",
+    "metin": "Forklift, konteyner taşımak için yapılmış iki kollu bir makinedir. Ayaklarının yerinde tekerlekler vardır, arkasındaki kuyruk tekerleği onu ayakta tutar. İşaret ışığı mavidir; yoğun siste önce bu mavi ışık, ardından iki farı seçilir.",
+    "maddeler": {
+      "Eklendi": ["44 ayrı parçadan oluşan Forklift modeli ve kaplaması", "Beş duruş: devriye, tetikte, hücum, vuruş ve yere vurma", "Mavi işaret ışığı, farlar ve sırttaki batarya bölmesinin ışığı", "Uzaktan bakıldığında sadeleşen üç ayrıntı seviyesi"],
+      "Sürüyor": ["Forklift'in hareketi, saldırısı ve sesleri üzerinde çalışılıyor. Şu an yalnızca görünümü hazırdır."]
+    },
+    "gorseller": [
+      ["forklift-sis-hucum", "Forklift sisli sokakta farları yanık hâlde oyuncuya doğru geliyor", "Gündüz sisinde hücum duruşu"],
+      ["forklift-gece-hucum", "Gece sodyum lambalarının altında Forklift'in farları ve mavi ışığı", "Gece, sodyum lambalarının altında"],
+      ["forklift-yakin-bas", "Forklift'in başı, mavi ışıklı göz bandı ve farları", "Baş ve göz bandı"],
+      ["forklift-yakin-batarya", "Forklift'in sırtında kafes içindeki parlayan batarya", "Sırttaki batarya: zayıf noktası"]
+    ]
+  },
+  {
+    "no": "07", "baslik": "Toplama, üretim ve ilk üs", "tarih": "2026-12-30", "konu": "us", "durum": "var",
+    "ozet": "Limandan toplanan malzeme artık işe yarıyor: tezgâhta üretim yapılıyor, ahşap parçalarla kapalı bir üs kuruluyor.",
+    "metin": "Oyunun temel döngüsünün ilk yarısı oynanabilir durumdadır. Sandık, varil, palet ve panolar aranıyor, çıkan malzeme çantaya giriyor, tezgâhta işleniyor ve yapıya dönüşüyor. Ölen oyuncunun çantası düştüğü yerde kalıyor.",
+    "maddeler": {
+      "Eklendi": ["24 gözlü çanta, 30 gözlü sandık ve 14 eşya", "Beş üretim tarifi ve tezgâh", "Altı ahşap yapı parçası: temel, duvar, kapılı duvar, pencereli duvar, kapı ve tavan", "Yerleştirmeden önce yeşil veya kırmızı görünen saydam önizleme", "Sökülen parçadan malzemenin yarısını geri alma", "Gürültü: Gözcü adım, atış, çekiç ve kapı sesini duyup sesin geldiği yeri arıyor", "Düşme hasarı, ölüm ve 15 dakika yerde kalan çanta", "Dünya ve oyuncu kaydı"]
+    },
+    "gorseller": [
+      ["asama3-insa-on", "Konteynerlerin arasında kurulmuş ahşap yapının açık kapısı", "Kapısı açık ilk üs"],
+      ["asama3-insa-onizleme", "Yere konmak üzere olan temelin yeşil önizlemesi ve altta parça listesi", "Yeşil önizleme: yer uygun"],
+      ["asama3-insa-ic", "Ahşap yapının içi, çapraz kirişler ve parmaklıklı pencere", "Üssün içi"],
+      ["asama3-esya-us", "Tezgâh ve yeşil sandık, sağda toplanan eşyaların listesi", "Tezgâh, sandık ve toplanan malzeme"]
+    ]
+  },
+  {
+    "no": "06", "baslik": "Ortak oyunun altyapısı", "tarih": "2026-12-30", "konu": "ag", "durum": "surer",
+    "ozet": "Dünya artık birden fazla oyuncuya göre çalışıyor. Aynı kod tek oyunculu ve ortak oyunu birlikte yürütüyor.",
+    "metin": "Hasar, ganimet, inşa ve makine davranışı oyunu kuran tarafta kesinleşir, diğer oyunculara aktarılır. Böylece iki oyuncu aynı Gözcü'yü aynı yerde görür, kopan parça ikisinde de aynı yere düşer.",
+    "maddeler": {
+      "Eklendi": ["En çok dört oyunculu oturum", "Steam arkadaş listesi üzerinden davet ve katılma", "Bağlantısı kopan oyuncunun oyundan düzenli biçimde çıkarılması"],
+      "Sürüyor": ["Aynı bilgisayardaki iki oyunla sınandı. Farklı Steam hesaplarıyla internet üzerinden deneme henüz yapılmadı.", "Diğer oyuncunun gövdesi ile başlangıç ekranı geçicidir."]
+    },
+    "gorseller": []
+  },
+  {
+    "no": "05", "baslik": "Gözcü çalışıyor", "tarih": "2026-12-30", "konu": "makine", "durum": "var",
+    "ozet": "Gözcü devriye geziyor, görüyor, alarm veriyor, kaybettiği oyuncuyu arıyor ve vurulan parçasını gerçekten kaybediyor.",
+    "metin": "Gözcü'nün ışığı ne düşündüğünü söyler: kehribar arar, beyaz fark eder, kırmızı alarm verir. Vurulan her parça ayrı kopar. Tek pervanesi kopan Gözcü yalpalar, ikincisi de koparsa düşer.",
+    "maddeler": {
+      "Eklendi": ["Devriye, fark etme, alarm, arama ve kör uçuş davranışları", "Sis yoğunlaştıkça kısalan görüş", "Kopabilen on parça ve parçaya göre değişen sonuç", "Anteni sağlam Gözcü'nün 60 metre içindeki diğer Gözcüleri çağırması", "Düşen enkazın ve kopan parçaların toplanabilmesi"]
+    },
+    "gorseller": [
+      ["gozcu-gece-4-yakin", "Gece alarm veren Gözcü'nün kırmızı ışığı konteyneri aydınlatıyor", "Alarm: kırmızı ışık"],
+      ["gozcu-sis-2-fark", "Yoğun siste uzaktaki Gözcü'nün beyaz ışığı", "Yoğun siste fark etme anı"],
+      ["gozcu-yakin-yalpalama", "Pervanesi kopan Gözcü yana yatarak uçuyor", "Bir pervanesi eksik"],
+      ["gozcu-yakin-enkaz", "Yere düşmüş Gözcü enkazı ve kopan pervanesi", "Düştükten sonra"]
+    ]
+  },
+  {
+    "no": "04", "baslik": "Çivi tabancası ve eller", "tarih": "2026-12-30", "konu": "silah", "durum": "var",
+    "ozet": "İlk silah: hurdadan toplanmış, basınçlı havayla çalışan, on çivilik bir tabanca.",
+    "metin": "Çivi ışın değil, gerçek bir mermidir. Uçarken düşer, sac yüzeye dar açıyla gelirse seker, dik gelirse saplanıp kalır. Tabancanın üstündeki göstergenin ibresi, şarjörde kalan çiviyi gösterir.",
+    "maddeler": {
+      "Eklendi": ["Çivi tabancası, eldivenli eller ve ceket kolu", "Nişan alma, koşma, şarjör değiştirme ve kurma hareketleri", "Metal, beton, ahşap ve suya göre değişen isabet izi ve sesi", "Sekme ve saplanma"]
+    },
+    "gorseller": [
+      ["silah-elde", "Birinci şahıs görünümde çivi tabancası, arkada sisli konteyner sokağı", "Elde"],
+      ["silah-nisan", "Nişan alınmış çivi tabancası", "Nişan alırken"],
+      ["silah-doldur2", "Şarjörü değiştirilen çivi tabancası", "Şarjör değişimi"],
+      ["silah-sapma-konteyner-yakin", "Mavi konteyner sacına saplanmış çiviler", "Saca saplanan çiviler"]
+    ]
+  },
+  {
+    "no": "03", "baslik": "Rıhtım ve hareket", "tarih": "2026-12-30", "konu": "dunya", "durum": "var",
+    "ozet": "Gezilebilen ilk alan: konteyner sokakları, rıhtım vinci, depo ve deniz kıyısı.",
+    "metin": "Kuzey Saha, oyunun sınandığı ilk alandır. Asıl harita bundan çok daha geniş olacaktır; bu rıhtım hareketin, sisin ve makinelerin denendiği yerdir.",
+    "maddeler": {
+      "Eklendi": ["Konteynerler, rıhtım vinci, depo, iskele babaları ve küçük eşyalar", "Su birikintili beton zemin ve dalgalı deniz", "Yürüme, koşma, eğilme, zıplama, merdiven tırmanma ve yüzme"]
+    },
+    "gorseller": [
+      ["rihtim-iskele", "Rıhtım kenarı, vinç ve sisli deniz", "Rıhtım kenarı"],
+      ["rihtim-gece-iskele", "Gece tek lambanın aydınlattığı rıhtım", "Gece"],
+      ["rihtim-vinc-merdiven", "Paslı turuncu rıhtım vincinin merdiveni", "Vincin merdiveni"],
+      ["rihtim-yakin-yuzey", "Boyası dökülmüş konteynerler ve paslı variller", "Yüzey ayrıntıları"]
+    ]
+  },
+  {
+    "no": "02", "baslik": "Hacimsel sis", "tarih": "2026-12-30", "konu": "dunya", "durum": "var",
+    "ozet": "Sis bir perde değil, içinden ışık geçen gerçek bir hacim. Oyunun kimliği bu denemeyle belirlendi.",
+    "metin": "Lamba ve makine ışıkları sisin içinde koni hâlinde görünür. Oyuncu bir makineyi çoğu zaman gövdesinden önce ışığından tanır. Görüntüler, sisin sınandığı basit deneme sahnesinden alınmıştır.",
+    "maddeler": {
+      "Eklendi": ["Işığın içinden geçtiği hacimsel sis", "Dört hava: sissiz, hafif gündüz sisi, yoğun gündüz sisi ve yoğun gece sisi", "Yoğunluğu yer yer değişen, hareket eden sis kümeleri"]
+    },
+    "gorseller": [
+      ["sis-sis-1-gunduzhafif", "Deneme sahnesinde hafif gündüz sisi", "Hafif gündüz sisi"],
+      ["sis-sis-2-gunduzyogun", "Deneme sahnesinde yoğun gündüz sisi", "Yoğun gündüz sisi"],
+      ["sis-sis-3-geceyogun", "Deneme sahnesinde yoğun gece sisi", "Yoğun gece sisi"],
+      ["sis-sis-0-sissiz", "Deneme sahnesinin sissiz hâli", "Aynı yer, sissiz"]
+    ]
+  },
+  {
+    "no": "01", "baslik": "İlk makine: Gözcü", "tarih": "2026-12-30", "konu": "makine", "durum": "var",
+    "ozet": "Eski bir sayım drone'u. Küçük bir konteyneri andıran gövdesi, hoparlörü ve tek gözüyle limanın ilk sakini.",
+    "metin": "Gözcü, limandaki konteynerleri saymak için yapılmıştı. Oyunun görünüm ölçütü bu makineyle belirlendi: her parçası ayrı durur ve ayrı kopar.",
+    "maddeler": {
+      "Eklendi": ["Gözcü modeli, kaplaması ve ışıkları", "On hareket: süzülme, ilerleme, dönüşler, arama, fark etme, alarm, vurulma, yalpalama ve düşme"]
+    },
+    "video": ["gozcu-hareketler.mp4", "model-unity-arama", "Gözcü'nün bütün hareketleri art arda (sessiz)"],
+    "gorseller": [
+      ["model-unity-farketme", "Beyaz ışığı yanan Gözcü", "Fark etme"],
+      ["model-unity-alarm", "Kırmızı ışığı yanan Gözcü", "Alarm"]
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sabriaydin.github.io/alarga/sitemap.xml

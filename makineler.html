@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Makineler | Alarga</title>
+<meta name="description" content="Limandaki makinelerin dosyaları: Gözcü ve Forklift döndürülebilir modelleriyle, parçaları ve zayıf noktalarıyla. Taşıyıcı ve Vinç sırada.">
+<link rel="canonical" href="https://sabriaydin.github.io/alarga/makineler.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Alarga">
+<meta property="og:title" content="Makineler | Alarga">
+<meta property="og:description" content="Limandaki makinelerin dosyaları: Gözcü ve Forklift döndürülebilir modelleriyle, parçaları ve zayıf noktalarıyla. Taşıyıcı ve Vinç sırada.">
+<meta property="og:url" content="https://sabriaydin.github.io/alarga/makineler.html">
+<meta property="og:image" content="https://sabriaydin.github.io/alarga/gorsel/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c121a">
+<link rel="icon" href="gorsel/simge-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="gorsel/simge-180.png">
+<link rel="preload" href="yazi/AlargaSablon.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="stil/site.css">
+</head>
+<body class="gece">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust"><div class="kab"><a class="marka" href="index.html" aria-label="Alarga ana sayfa">Alarga</a><button type="button" class="menu-ac" aria-expanded="false" aria-controls="menu">Menü</button><nav id="menu" aria-label="Ana menü"><a href="oyun.html">Oyun</a><a href="makineler.html" aria-current="page">Makineler</a><a href="rehber/index.html">Rehber</a><a href="guncellemeler.html">Güncellemeler</a><a href="indir.html" class="dugme">İndir</a></nav></div></header>
+<main id="icerik">
+<header class="bas"><img src="gorsel/ekran/gozcu-gece-4-yakin-k.webp" srcset="gorsel/ekran/gozcu-gece-4-yakin-k.webp 960w, gorsel/ekran/gozcu-gece-4-yakin.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high"><div class="sis"></div><div class="kab"><h1>Makineler</h1><p class="giris">Her birinin kendi ışığı, sesi ve zayıf noktası vardır. Sisin içinde önce bunlar tanınır.</p></div></header>
+<section class="bolum" id="gozcu"><div class="kab"><h2>Gözcü</h2><p class="giris" style="margin-top:1rem">Limanın eski sayım drone'u. Silahı yoktur; gördüğünü bildirir ve peşini bırakmaz. Sürükleyerek çevirin, parçalara dokunun.</p>
+<div class="dosya"><div class="doner" data-makine="gozcu" data-ilk="-2"><div class="doner-kutu"><canvas width="840" height="560" tabindex="0" role="img" aria-label="Döndürülebilir Gözcü modeli. Sol ve sağ ok tuşlarıyla çevrilir."></canvas></div>
+<div class="doner-alt"><div class="sekmeler" role="group" aria-label="Gözcü'nün ışığı">
+<button type="button" aria-pressed="true" data-durum="ara" style="--r:#f2a33a" data-ses="ses/gozcu-ugultu.mp3" data-bilgi="Kehribar ışık: devriye geziyor ve çevreyi tarıyor. Pervanelerinin uğultusu yaklaştığını belli eder.">Arıyor</button>
+<button type="button" aria-pressed="false" data-durum="bak" style="--r:#dfeaf2" data-ses="ses/gozcu-fark-etme.mp3" data-bilgi="Beyaz ışık: durur ve şüphelendiği yere bakar. Alarma geçmeden önce en az 0,9 saniye bekler.">Fark etti</button>
+<button type="button" aria-pressed="false" data-durum="alarm" style="--r:#ff5a48" data-ses="ses/gozcu-siren.mp3" data-bilgi="Kırmızı ışık ve siren: oyuncuyu izler, altı saniyede bir 60 metre içindeki makineleri çağırır.">Alarm</button></div>
+<p class="durum-bilgi" aria-live="polite">Renge basıldığında makinenin sesi de çalar.</p></div></div>
+<div><p class="parca-bilgi" aria-live="polite" data-bos="On parçanın her biri ayrı kopar. Çivi sayıları yakın mesafeden yapılan isabetler içindir.">On parçanın her biri ayrı kopar. Çivi sayıları yakın mesafeden yapılan isabetler içindir.</p>
+<ul class="parcalar">
+<li><button type="button" aria-pressed="false" data-ad="Pervaneler" data-parca="Rotor_OnSag Rotor_OnSol Rotor_ArkaSag Rotor_ArkaSol" data-bilgi="Zayıf nokta. Biri koparsa Gözcü yalpalar ve hızı yarıya iner. İkincisi de koparsa düşer."><img src="gorsel/simge/pervane.webp" width="128" height="128" alt="" loading="lazy"><span>Pervaneler</span><small>2 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Göz" data-parca="Goz" data-bilgi="Zayıf nokta. Koparsa Gözcü göremez, bölgesinin çevresinde kör uçar."><img src="gorsel/simge/mercek.webp" width="128" height="128" alt="" loading="lazy"><span>Göz</span><small>2 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Batarya" data-parca="Batarya" data-bilgi="Gövdenin arkasındadır. Koparsa güç kesilir ve makine hemen düşer."><img src="gorsel/simge/batarya.webp" width="128" height="128" alt="" loading="lazy"><span>Batarya</span><small>3 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Anten" data-parca="Anten" data-bilgi="Koparsa Gözcü diğerlerini çağıramaz, çağrılara da gelmez."><img src="gorsel/simge/anten.webp" width="128" height="128" alt="" loading="lazy"><span>Anten</span><small>1 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Hoparlör" data-parca="Hoparlor" data-bilgi="Gövdenin üstündeki huni. Toplanan hoparlör tezgâhta 6 tele dönüşür."><img src="gorsel/simge/hoparlor.webp" width="128" height="128" alt="" loading="lazy"><span>Hoparlör</span><small>2 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Tarayıcı" data-parca="Tarayici" data-bilgi="Gövdenin altındaki ışık çubuğu. Koparıldığında toplanabilir."><img src="gorsel/simge/tarayici.webp" width="128" height="128" alt="" loading="lazy"><span>Tarayıcı</span><small>2 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Fener" data-parca="Fener" data-bilgi="Gövdenin üstündeki işaret lambası. Koparıldığında toplanabilir."><img src="gorsel/simge/fener.webp" width="128" height="128" alt="" loading="lazy"><span>Fener</span><small>1 çivi</small></button></li>
+</ul></div></div>
+<div class="ikili ara" style="align-items:start"><dl class="bilgi"><dt>Durum</dt><dd><span class="durum var">Oyunda</span></dd><dt>Görüş</dt><dd>Açık havada 22 metre, yoğun siste 13 metre</dd><dt>Hız</dt><dd>Devriyede saniyede 2,4 metre, alarmda 7 metre. Koşan oyuncu 5,8 metre gider.</dd><dt>Ağırlık</dt><dd>18 kilogram</dd></dl>
+<div class="yigin"><p>Gözcü koşarak geride bırakılamaz. Görüşünü kesen bir konteynerin arkasına geçmek ve oradan uzaklaşmak gerekir.</p><p><a href="rehber/gozcu.html">Gözcü'den korunma rehberi</a></p></div></div></div></section>
+
+<section class="bolum" id="forklift" style="padding-top:0"><div class="kab"><h2>Forklift</h2><p class="giris" style="margin-top:1rem">Konteyner taşımak için yapılmış, tekerlek ayaklı yük robotu. Çatallarıyla hücum etmesi ve duvar delmesi planlanıyor.</p>
+<div class="dosya"><div class="doner" data-makine="forklift" data-isik="isaret" data-ilk="-2" style="--isik:#2bb4ff"><div class="doner-kutu"><canvas width="720" height="720" tabindex="0" role="img" aria-label="Döndürülebilir Forklift modeli. Sol ve sağ ok tuşlarıyla çevrilir."></canvas></div></div>
+<div><p class="parca-bilgi" aria-live="polite" data-bos="Bu dosya tasarım bilgisidir. Forklift'in görünümü hazırdır, davranışı üzerinde çalışılıyor.">Bu dosya tasarım bilgisidir. Forklift'in görünümü hazırdır, davranışı üzerinde çalışılıyor.</p>
+<ul class="parcalar">
+<li><button type="button" aria-pressed="false" data-ad="Batarya" data-parca="Batarya" data-bilgi="Tasarlanan zayıf nokta. Sırttaki kafesin içindedir; görmek için arkasına geçmek gerekir."><span>Batarya</span><small>Zayıf nokta</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Çatallar" data-parca="Catal_Sag Catal_Sol" data-bilgi="Yük kaldıran çelik çatallar. Hücumda öne uzanır."><span>Çatallar</span><small>Silahı</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Baş" data-parca="Kafa" data-bilgi="Mavi ışıklı göz bandını taşır. Gövdeden bağımsız döner."><span>Baş</span><small>Görüş</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Farlar" data-parca="Far_Sag Far_Sol" data-bilgi="Yoğun siste bile uzaktan seçilen iki beyaz ışık."><span>Farlar</span><small>Işık</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Kuyruk tekerleği" data-parca="Kuyruk" data-bilgi="Gövdeyi arkadan destekleyen üçüncü dayanak."><span>Kuyruk tekerleği</span><small>Denge</small></button></li>
+</ul><dl class="bilgi ara"><dt>Durum</dt><dd><span class="durum surer">Üzerinde çalışılıyor</span></dd><dt>Işığı</dt><dd>Mavi işaret ışığı, beyaz farlar</dd><dt>Yapısı</dt><dd>44 ayrı parça</dd></dl></div></div>
+<div class="mozaik ara"><figure class="g4"><button type="button" class="buyut" data-buyuk="gorsel/ekran/forklift-gece-arka.webp" aria-label="Büyüt: Arkadan: batarya bölmesi"><img src="gorsel/ekran/forklift-gece-arka-k.webp" srcset="gorsel/ekran/forklift-gece-arka-k.webp 960w, gorsel/ekran/forklift-gece-arka.webp 1920w" sizes="(max-width: 700px) 92vw, 400px" width="1920" height="1080" alt="Gece Forklift&#x27;in arkadan görünüşü, sırtında parlayan batarya" loading="lazy" decoding="async"></button><figcaption>Arkadan: batarya bölmesi</figcaption></figure><figure class="g4"><button type="button" class="buyut" data-buyuk="gorsel/ekran/forklift-kopuk.webp" aria-label="Büyüt: Kopan parçalar"><img src="gorsel/ekran/forklift-kopuk-k.webp" srcset="gorsel/ekran/forklift-kopuk-k.webp 960w, gorsel/ekran/forklift-kopuk.webp 1920w" sizes="(max-width: 700px) 92vw, 400px" width="1920" height="1080" alt="Çatalı ve göğüs plakası kopmuş Forklift" loading="lazy" decoding="async"></button><figcaption>Kopan parçalar</figcaption></figure><figure class="g4"><button type="button" class="buyut" data-buyuk="gorsel/ekran/forklift-yogun-hucum.webp" aria-label="Büyüt: Yoğun siste hücum duruşu"><img src="gorsel/ekran/forklift-yogun-hucum-k.webp" srcset="gorsel/ekran/forklift-yogun-hucum-k.webp 960w, gorsel/ekran/forklift-yogun-hucum.webp 1920w" sizes="(max-width: 700px) 92vw, 400px" width="1920" height="1080" alt="Yoğun siste yaklaşan Forklift" loading="lazy" decoding="async"></button><figcaption>Yoğun siste hücum duruşu</figcaption></figure></div></div></section>
+
+<section class="bolum gunduz"><div class="sis"></div><div class="kab" style="position:relative"><h2>Sisin içinde bekleyenler</h2><div class="ikili ara" style="align-items:start">
+<div class="yigin"><h3>Taşıyıcı</h3><p>Yavaş ve zırhlı bir dev. Sırtındaki konteyner sökülürse içindeki ganimet yere düşecek. Zayıf noktaları bacak eklemleri ve konteyner kilitleri olarak planlanıyor.</p><p><span class="durum plan">Planlanıyor</span></p></div>
+<div class="yigin"><h3>Vinç</h3><p>Limanın hareketsiz görünen parçası. Yaklaşıldığında uyanacak bir bölüm sonu düşmanı. Zayıf noktaları kumanda kabini ve halat makaraları olarak planlanıyor.</p><p><span class="durum plan">Planlanıyor</span></p></div></div></div></section>
+</main>
+<footer class="alt"><div class="kab"><div class="yigin"><a class="marka" href="index.html">Alarga</a><p>Denizcilikte “açıkta, uzakta dur” anlamına gelir. Terk edilmiş limanda ise bir uyarıdır.</p></div>
+<ul><li><a href="oyun.html">Oyun hakkında</a></li><li><a href="makineler.html">Makineler</a></li><li><a href="guncellemeler.html">Güncelleme notları</a></li><li><a href="indir.html">İndir</a></li></ul>
+<ul><li><a href="rehber/baslangic.html">İlk adımlar</a></li><li><a href="rehber/kontroller.html">Kontroller</a></li><li><a href="rehber/insa.html">Üs kurmak</a></li><li><a href="rehber/index.html">Bütün rehberler</a></li></ul>
+<p class="ince">Alarga geliştirme aşamasındadır. Görüntüler geliştirme sürümünden alınmıştır, içerik ve sayısal değerler değişebilir. Bu site çerez kullanmaz ve ziyaretçi bilgisi toplamaz.</p></div></footer>
+<button type="button" class="saat" aria-label="Sayfanın başına dön"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#17130f"/><circle cx="50" cy="50" r="45" fill="#8a6a35"/><circle cx="50" cy="50" r="41" fill="#ece4cd"/><path d="M50 16A34 34 0 0 1 74 74" fill="none" stroke="#c4501f" stroke-width="4" stroke-dasharray="38 200" stroke-dashoffset="-42"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(-135.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-121.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-108.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-94.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-81.0 50 50)"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(-67.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-54.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-40.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-27.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-13.5 50 50)"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(0.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(13.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(27.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(40.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(54.0 50 50)"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(67.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(81.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(94.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(108.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(121.5 50 50)"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(135.0 50 50)"/><g class="ibre"><path d="M50 17L53 55H47Z" fill="#17130f"/></g><circle cx="50" cy="50" r="6" fill="#17130f"/></svg></button>
+<script src="betik/noktalar.js" defer></script><script src="betik/isik.js" defer></script><script src="betik/makine.js" defer></script><script src="betik/ortak.js" defer></script>
+</body>
+</html>

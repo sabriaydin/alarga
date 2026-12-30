@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alarga: Sisli limanda hayatta kalma oyunu</title>
+<meta name="description" content="Alarga, insanların terk ettiği sisli bir limanda geçen birinci şahıs keşif ve üs kurma oyunudur. Makineler hâlâ çalışıyor, ancak artık kimseyi dinlemiyor.">
+<link rel="canonical" href="https://sabriaydin.github.io/alarga/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Alarga">
+<meta property="og:title" content="Alarga: Sisli limanda hayatta kalma oyunu">
+<meta property="og:description" content="Alarga, insanların terk ettiği sisli bir limanda geçen birinci şahıs keşif ve üs kurma oyunudur. Makineler hâlâ çalışıyor, ancak artık kimseyi dinlemiyor.">
+<meta property="og:url" content="https://sabriaydin.github.io/alarga/">
+<meta property="og:image" content="https://sabriaydin.github.io/alarga/gorsel/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c121a">
+<link rel="icon" href="gorsel/simge-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="gorsel/simge-180.png">
+<link rel="preload" href="yazi/AlargaSablon.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="stil/site.css">
+</head>
+<body class="gunduz">
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust ust-ust"><div class="kab"><a class="marka" href="index.html" aria-label="Alarga ana sayfa">Alarga</a><button type="button" class="menu-ac" aria-expanded="false" aria-controls="menu">Menü</button><nav id="menu" aria-label="Ana menü"><a href="oyun.html">Oyun</a><a href="makineler.html">Makineler</a><a href="rehber/index.html">Rehber</a><a href="guncellemeler.html">Güncellemeler</a><a href="indir.html" class="dugme">İndir</a></nav></div></header>
+<main id="icerik">
+<section class="acilis" aria-label="Alarga">
+<div class="sahne"><canvas class="liman" aria-hidden="true"></canvas><h1>Alarga</h1><canvas class="ucan" aria-hidden="true"></canvas></div>
+<div class="levha"><div class="kab">
+<p class="giris">İnsanlar limanı terk etti, makineler çalışmayı sürdürdü. Sisin içinde topla, üssünü kur ve geceye dayan.</p>
+<div class="dugmeler"><a class="dugme" href="oyun.html">Oyunu tanıyın</a><a class="dugme cizgili" href="indir.html">İndirme durumu</a></div>
+<div class="gosterge" hidden><output aria-live="off">Arıyor</output><span class="olcek" aria-hidden="true"><i></i></span><p>Gözcü ani hareketi fark eder. İmleci yavaş gezdirin.</p><button type="button" class="ses" aria-pressed="false">Sesi aç</button></div>
+</div></div>
+</section>
+
+<section class="bolum gunduz soz"><div class="sis"></div><div class="kab">
+<p class="buyuk pus">Liman bir sabah boşaldı. Yükleme robotları ertesi gün yine işe başladı.</p>
+<div class="yigin pus"><p class="giris">Alarga, sahilde ve terk edilmiş bir limanda geçen birinci şahıs keşif ve üs kurma oyunudur. Liman sistemi kontrolden çıkmıştır; onun gözünde sahadaki her insan, yerinde durmayan bir yüktür.</p><p><a href="oyun.html">Dünyayı ve kuralları okuyun</a></p></div>
+</div></section>
+
+<section class="bolum gunduz dongu"><div class="kab"><h2>Bir seferin beş adımı</h2>
+<div class="ray"><ol>
+<li style="--n:0"><div class="konteyner k-mavi"><span>Keşfet</span></div><p>Sise gir. Işığı ve sesi oku, makineyi görmeden tanı.</p></li>
+<li style="--n:1"><div class="konteyner k-turuncu"><span>Topla</span></div><p>Sandıkları ara veya bir makineyi düşürüp parçalarını al.</p></li>
+<li style="--n:2"><div class="konteyner k-yesil"><span>Taşı</span></div><p>Üsse dön. Çantadaki her şey yolda kaybedilebilir.</p></li>
+<li style="--n:3"><div class="konteyner k-kirmizi"><span>Üret</span></div><p>Malzemeyi çiviye, duvara ve yeni donanıma çevir.</p></li>
+<li style="--n:4"><div class="konteyner k-gri"><span>Dayan</span></div><p>Gürültü makineleri çeker. Duvarların ne kadar sağlam olduğu o zaman anlaşılır.</p></li>
+</ol></div></div></section>
+
+<section class="bolum gece"><div class="kab dosya" style="margin-top:0">
+<div class="doner" data-makine="gozcu" data-ilk="-2"><div class="doner-kutu"><canvas width="840" height="560" tabindex="0" role="img" aria-label="Döndürülebilir Gözcü modeli. Sol ve sağ ok tuşlarıyla çevrilir."></canvas></div>
+<div class="doner-alt"><div class="sekmeler" role="group" aria-label="Gözcü'nün ışığı">
+<button type="button" aria-pressed="true" data-durum="ara" style="--r:#f2a33a" data-bilgi="Kehribar: devriye geziyor ve arıyor. Işığın dışında kalınması yeterlidir.">Arıyor</button>
+<button type="button" aria-pressed="false" data-durum="bak" style="--r:#dfeaf2" data-bilgi="Beyaz: bir şey fark etti, durup bakıyor. Saklanmak için yaklaşık bir saniye vardır.">Fark etti</button>
+<button type="button" aria-pressed="false" data-durum="alarm" style="--r:#ff5a48" data-bilgi="Kırmızı: alarm. Oyuncuyu izler ve yakındaki diğer Gözcüleri çağırır.">Alarm</button></div>
+<p class="durum-bilgi" aria-live="polite">Kehribar: devriye geziyor ve arıyor. Işığın dışında kalınması yeterlidir.</p></div></div>
+<div class="yigin"><h2>Rengi oku, hayatta kal</h2><p class="giris">Makineler ne düşündüğünü ışığıyla belli eder. Gözcü'nün üç rengi, siste verilecek her kararın başlangıcıdır.</p><p>Vurulan parça gerçekten kopar ve makineyi değiştirir. Pervanesi kopan Gözcü yalpalar, gözü kopan kör uçar, anteni kopan yardım çağıramaz.</p><div class="dugmeler"><a class="dugme" href="makineler.html">Makine dosyalarını açın</a></div></div>
+</div></section>
+
+<section class="gun" aria-label="Limanda bir gün"><div class="gun-cam">
+<img src="gorsel/ekran/forklift-sis-uzak-k.webp" srcset="gorsel/ekran/forklift-sis-uzak-k.webp 960w, gorsel/ekran/forklift-sis-uzak.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Gündüz hafif siste, konteyner sokağının ucunda bekleyen Forklift" loading="lazy" decoding="async">
+<img src="gorsel/ekran/forklift-yogun-hucum-k.webp" srcset="gorsel/ekran/forklift-yogun-hucum-k.webp 960w, gorsel/ekran/forklift-yogun-hucum.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Yoğun siste yalnızca farları ve mavi ışığı seçilen Forklift" loading="lazy" decoding="async">
+<img src="gorsel/ekran/forklift-gece-hucum-k.webp" srcset="gorsel/ekran/forklift-gece-hucum-k.webp 960w, gorsel/ekran/forklift-gece-hucum.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Gece sodyum lambalarının altında yaklaşan Forklift" loading="lazy" decoding="async">
+<div class="gun-perde"></div>
+<div class="gun-yazi"><div class="kab">
+<article class="etkin"><h2>Gündüz sokağın sonu görünür</h2><p>Bir gün 60 dakika sürecek: 40 dakika gündüz, 20 dakika gece. Hafif siste yol seçilir, makineler de oyuncuyu uzaktan seçer.</p></article>
+<article><h2>Sis iki tarafı da kör eder</h2><p>Sis, günün saatinden bağımsız ilerler. Yoğunlaştığında Gözcü'nün görüşü 22 metreden 13 metreye iner. Yaklaşan şey de o kadar geç görülür.</p></article>
+<article><h2>Gece, ışığı olan yaklaşır</h2><p>Sisli geceler en tehlikeli ve en kazançlı anlar olarak tasarlandı. Karanlıkta önce mavi ışık, sonra farlar, en son gövde seçilir.</p></article>
+</div></div></div></section>
+
+<section class="bolum gunduz"><div class="kab yigin"><h2>Limandan sökülen her şey üsse girer</h2><p class="giris">Tahta duvara, hurda çiviye, Gözcü'nün pervanesi yeniden hurdaya dönüşür. Parçalar hazır noktalarla birleşir, eşyalar istenen yere konur.</p>
+<div class="mozaik ara"><figure><button type="button" class="buyut" data-buyuk="gorsel/ekran/asama3-insa-dis.webp" aria-label="Büyüt: Konteyner sokağında kapalı bir üs"><img src="gorsel/ekran/asama3-insa-dis-k.webp" srcset="gorsel/ekran/asama3-insa-dis-k.webp 960w, gorsel/ekran/asama3-insa-dis.webp 1920w" sizes="(max-width: 700px) 92vw, 620px" width="1920" height="1080" alt="Konteynerlerin arasında kurulmuş ahşap üs" loading="lazy" decoding="async"></button><figcaption>Konteyner sokağında kapalı bir üs</figcaption></figure><figure><button type="button" class="buyut" data-buyuk="gorsel/ekran/asama3-insa-gece.webp" aria-label="Büyüt: Aynı üs, gece"><img src="gorsel/ekran/asama3-insa-gece-k.webp" srcset="gorsel/ekran/asama3-insa-gece-k.webp 960w, gorsel/ekran/asama3-insa-gece.webp 1920w" sizes="(max-width: 700px) 92vw, 620px" width="1920" height="1080" alt="Gece, uzaktaki lambanın ışığında ahşap üs" loading="lazy" decoding="async"></button><figcaption>Aynı üs, gece</figcaption></figure></div>
+<div class="dugmeler"><a class="dugme" href="rehber/insa.html">Üs kurma rehberi</a></div></div></section>
+
+<section class="bolum gunduz" style="padding-top:0"><div class="kab"><h2>Son gelişmeler</h2><div class="ara"><ul class="son"><li><a href="guncellemeler.html#not-08"><div class="kare"><img src="gorsel/ekran/forklift-sis-hucum-k.webp" srcset="gorsel/ekran/forklift-sis-hucum-k.webp 960w, gorsel/ekran/forklift-sis-hucum.webp 1920w" sizes="(max-width: 860px) 92vw, 400px" width="1920" height="1080" alt="Forklift sisli sokakta farları yanık hâlde oyuncuya doğru geliyor" loading="lazy" decoding="async"></div><h3>Forklift&#x27;in görünümü</h3><p>Limanın ağır işçisi ortaya çıktı: tekerlek ayaklı, çatal kollu, 1,4 tonluk bir yük robotu.</p></a></li><li><a href="guncellemeler.html#not-07"><div class="kare"><img src="gorsel/ekran/asama3-insa-on-k.webp" srcset="gorsel/ekran/asama3-insa-on-k.webp 960w, gorsel/ekran/asama3-insa-on.webp 1920w" sizes="(max-width: 860px) 92vw, 400px" width="1920" height="1080" alt="Konteynerlerin arasında kurulmuş ahşap yapının açık kapısı" loading="lazy" decoding="async"></div><h3>Toplama, üretim ve ilk üs</h3><p>Limandan toplanan malzeme artık işe yarıyor: tezgâhta üretim yapılıyor, ahşap parçalarla kapalı bir üs kuruluyor.</p></a></li><li><a href="guncellemeler.html#not-05"><div class="kare"><img src="gorsel/ekran/gozcu-gece-4-yakin-k.webp" srcset="gorsel/ekran/gozcu-gece-4-yakin-k.webp 960w, gorsel/ekran/gozcu-gece-4-yakin.webp 1920w" sizes="(max-width: 860px) 92vw, 400px" width="1920" height="1080" alt="Gece alarm veren Gözcü&#x27;nün kırmızı ışığı konteyneri aydınlatıyor" loading="lazy" decoding="async"></div><h3>Gözcü çalışıyor</h3><p>Gözcü devriye geziyor, görüyor, alarm veriyor, kaybettiği oyuncuyu arıyor ve vurulan parçasını gerçekten kaybediyor.</p></a></li></ul></div><p class="ara"><a href="guncellemeler.html">Bütün güncelleme notları</a></p></div></section>
+
+<section class="tam"><img src="gorsel/ekran/rihtim-gece-sokak-k.webp" srcset="gorsel/ekran/rihtim-gece-sokak-k.webp 960w, gorsel/ekran/rihtim-gece-sokak.webp 1920w" sizes="100vw" width="1920" height="1080" alt="Gece sodyum lambalarının aydınlattığı sisli konteyner sokağı" loading="lazy" decoding="async"><div class="kab yigin"><h2>Liman henüz kapalı</h2><p class="giris">Alarga geliştiriliyor. Herkese açık ilk sürüm hazır olduğunda indirme sayfasında duyurulacak.</p><div class="dugmeler"><a class="dugme" href="indir.html">İndirme sayfası</a><a class="dugme cizgili" href="rehber/index.html">Rehberleri okuyun</a></div></div></section>
+</main>
+<footer class="alt"><div class="kab"><div class="yigin"><a class="marka" href="index.html">Alarga</a><p>Denizcilikte “açıkta, uzakta dur” anlamına gelir. Terk edilmiş limanda ise bir uyarıdır.</p></div>
+<ul><li><a href="oyun.html">Oyun hakkında</a></li><li><a href="makineler.html">Makineler</a></li><li><a href="guncellemeler.html">Güncelleme notları</a></li><li><a href="indir.html">İndir</a></li></ul>
+<ul><li><a href="rehber/baslangic.html">İlk adımlar</a></li><li><a href="rehber/kontroller.html">Kontroller</a></li><li><a href="rehber/insa.html">Üs kurmak</a></li><li><a href="rehber/index.html">Bütün rehberler</a></li></ul>
+<p class="ince">Alarga geliştirme aşamasındadır. Görüntüler geliştirme sürümünden alınmıştır, içerik ve sayısal değerler değişebilir. Bu site çerez kullanmaz ve ziyaretçi bilgisi toplamaz.</p></div></footer>
+<button type="button" class="saat" aria-label="Sayfanın başına dön"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#17130f"/><circle cx="50" cy="50" r="45" fill="#8a6a35"/><circle cx="50" cy="50" r="41" fill="#ece4cd"/><path d="M50 16A34 34 0 0 1 74 74" fill="none" stroke="#c4501f" stroke-width="4" stroke-dasharray="38 200" stroke-dashoffset="-42"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(-135.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-121.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-108.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-94.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-81.0 50 50)"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(-67.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-54.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-40.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-27.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(-13.5 50 50)"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(0.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(13.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(27.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(40.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(54.0 50 50)"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(67.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(81.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(94.5 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(108.0 50 50)"/><path d="M50 13v5" stroke="#17130f" stroke-width="1.3" transform="rotate(121.5 50 50)"/><path d="M50 13v8" stroke="#17130f" stroke-width="2.6" transform="rotate(135.0 50 50)"/><g class="ibre"><path d="M50 17L53 55H47Z" fill="#17130f"/></g><circle cx="50" cy="50" r="6" fill="#17130f"/></svg></button>
+<script src="betik/noktalar.js" defer></script><script src="betik/isik.js" defer></script><script src="betik/liman.js" defer></script><script src="betik/makine.js" defer></script><script src="betik/ortak.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+baslik: Makineler
+aciklama: Limandaki makinelerin dosyaları: Gözcü ve Forklift döndürülebilir modelleriyle, parçaları ve zayıf noktalarıyla. Taşıyıcı ve Vinç sırada.
+vakit: gece
+bolum: makineler.html
+betik: noktalar isik makine
+---
+[[bas:gozcu-gece-4-yakin|Makineler|Her birinin kendi ışığı, sesi ve zayıf noktası vardır. Sisin içinde önce bunlar tanınır.]]
+<section class="bolum" id="gozcu"><div class="kab"><h2>Gözcü</h2><p class="giris" style="margin-top:1rem">Limanın eski sayım drone'u. Silahı yoktur; gördüğünü bildirir ve peşini bırakmaz. Sürükleyerek çevirin, parçalara dokunun.</p>
+<div class="dosya"><div class="doner" data-makine="gozcu" data-ilk="-2"><div class="doner-kutu"><canvas width="840" height="560" tabindex="0" role="img" aria-label="Döndürülebilir Gözcü modeli. Sol ve sağ ok tuşlarıyla çevrilir."></canvas></div>
+<div class="doner-alt"><div class="sekmeler" role="group" aria-label="Gözcü'nün ışığı">
+<button type="button" aria-pressed="true" data-durum="ara" style="--r:#f2a33a" data-ses="ses/gozcu-ugultu.mp3" data-bilgi="Kehribar ışık: devriye geziyor ve çevreyi tarıyor. Pervanelerinin uğultusu yaklaştığını belli eder.">Arıyor</button>
+<button type="button" aria-pressed="false" data-durum="bak" style="--r:#dfeaf2" data-ses="ses/gozcu-fark-etme.mp3" data-bilgi="Beyaz ışık: durur ve şüphelendiği yere bakar. Alarma geçmeden önce en az 0,9 saniye bekler.">Fark etti</button>
+<button type="button" aria-pressed="false" data-durum="alarm" style="--r:#ff5a48" data-ses="ses/gozcu-siren.mp3" data-bilgi="Kırmızı ışık ve siren: oyuncuyu izler, altı saniyede bir 60 metre içindeki makineleri çağırır.">Alarm</button></div>
+<p class="durum-bilgi" aria-live="polite">Renge basıldığında makinenin sesi de çalar.</p></div></div>
+<div><p class="parca-bilgi" aria-live="polite" data-bos="On parçanın her biri ayrı kopar. Çivi sayıları yakın mesafeden yapılan isabetler içindir.">On parçanın her biri ayrı kopar. Çivi sayıları yakın mesafeden yapılan isabetler içindir.</p>
+<ul class="parcalar">
+<li><button type="button" aria-pressed="false" data-ad="Pervaneler" data-parca="Rotor_OnSag Rotor_OnSol Rotor_ArkaSag Rotor_ArkaSol" data-bilgi="Zayıf nokta. Biri koparsa Gözcü yalpalar ve hızı yarıya iner. İkincisi de koparsa düşer.">[[esya:pervane]]<span>Pervaneler</span><small>2 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Göz" data-parca="Goz" data-bilgi="Zayıf nokta. Koparsa Gözcü göremez, bölgesinin çevresinde kör uçar.">[[esya:mercek]]<span>Göz</span><small>2 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Batarya" data-parca="Batarya" data-bilgi="Gövdenin arkasındadır. Koparsa güç kesilir ve makine hemen düşer.">[[esya:batarya]]<span>Batarya</span><small>3 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Anten" data-parca="Anten" data-bilgi="Koparsa Gözcü diğerlerini çağıramaz, çağrılara da gelmez.">[[esya:anten]]<span>Anten</span><small>1 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Hoparlör" data-parca="Hoparlor" data-bilgi="Gövdenin üstündeki huni. Toplanan hoparlör tezgâhta 6 tele dönüşür.">[[esya:hoparlor]]<span>Hoparlör</span><small>2 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Tarayıcı" data-parca="Tarayici" data-bilgi="Gövdenin altındaki ışık çubuğu. Koparıldığında toplanabilir.">[[esya:tarayici]]<span>Tarayıcı</span><small>2 çivi</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Fener" data-parca="Fener" data-bilgi="Gövdenin üstündeki işaret lambası. Koparıldığında toplanabilir.">[[esya:fener]]<span>Fener</span><small>1 çivi</small></button></li>
+</ul></div></div>
+<div class="ikili ara" style="align-items:start"><dl class="bilgi"><dt>Durum</dt><dd>[[durum:var]]</dd><dt>Görüş</dt><dd>Açık havada 22 metre, yoğun siste 13 metre</dd><dt>Hız</dt><dd>Devriyede saniyede 2,4 metre, alarmda 7 metre. Koşan oyuncu 5,8 metre gider.</dd><dt>Ağırlık</dt><dd>18 kilogram</dd></dl>
+<div class="yigin"><p>Gözcü koşarak geride bırakılamaz. Görüşünü kesen bir konteynerin arkasına geçmek ve oradan uzaklaşmak gerekir.</p><p><a href="rehber/gozcu.html">Gözcü'den korunma rehberi</a></p></div></div></div></section>
+
+<section class="bolum" id="forklift" style="padding-top:0"><div class="kab"><h2>Forklift</h2><p class="giris" style="margin-top:1rem">Konteyner taşımak için yapılmış, tekerlek ayaklı yük robotu. Çatallarıyla hücum etmesi ve duvar delmesi planlanıyor.</p>
+<div class="dosya"><div class="doner" data-makine="forklift" data-isik="isaret" data-ilk="-2" style="--isik:#2bb4ff"><div class="doner-kutu"><canvas width="720" height="720" tabindex="0" role="img" aria-label="Döndürülebilir Forklift modeli. Sol ve sağ ok tuşlarıyla çevrilir."></canvas></div></div>
+<div><p class="parca-bilgi" aria-live="polite" data-bos="Bu dosya tasarım bilgisidir. Forklift'in görünümü hazırdır, davranışı üzerinde çalışılıyor.">Bu dosya tasarım bilgisidir. Forklift'in görünümü hazırdır, davranışı üzerinde çalışılıyor.</p>
+<ul class="parcalar">
+<li><button type="button" aria-pressed="false" data-ad="Batarya" data-parca="Batarya" data-bilgi="Tasarlanan zayıf nokta. Sırttaki kafesin içindedir; görmek için arkasına geçmek gerekir."><span>Batarya</span><small>Zayıf nokta</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Çatallar" data-parca="Catal_Sag Catal_Sol" data-bilgi="Yük kaldıran çelik çatallar. Hücumda öne uzanır."><span>Çatallar</span><small>Silahı</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Baş" data-parca="Kafa" data-bilgi="Mavi ışıklı göz bandını taşır. Gövdeden bağımsız döner."><span>Baş</span><small>Görüş</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Farlar" data-parca="Far_Sag Far_Sol" data-bilgi="Yoğun siste bile uzaktan seçilen iki beyaz ışık."><span>Farlar</span><small>Işık</small></button></li>
+<li><button type="button" aria-pressed="false" data-ad="Kuyruk tekerleği" data-parca="Kuyruk" data-bilgi="Gövdeyi arkadan destekleyen üçüncü dayanak."><span>Kuyruk tekerleği</span><small>Denge</small></button></li>
+</ul><dl class="bilgi ara"><dt>Durum</dt><dd>[[durum:surer]]</dd><dt>Işığı</dt><dd>Mavi işaret ışığı, beyaz farlar</dd><dt>Yapısı</dt><dd>44 ayrı parça</dd></dl></div></div>
+<div class="mozaik ara">[[r:forklift-gece-arka|Gece Forklift'in arkadan görünüşü, sırtında parlayan batarya|Arkadan: batarya bölmesi|g4]][[r:forklift-kopuk|Çatalı ve göğüs plakası kopmuş Forklift|Kopan parçalar|g4]][[r:forklift-yogun-hucum|Yoğun siste yaklaşan Forklift|Yoğun siste hücum duruşu|g4]]</div></div></section>
+
+<section class="bolum gunduz"><div class="sis"></div><div class="kab" style="position:relative"><h2>Sisin içinde bekleyenler</h2><div class="ikili ara" style="align-items:start">
+<div class="yigin"><h3>Taşıyıcı</h3><p>Yavaş ve zırhlı bir dev. Sırtındaki konteyner sökülürse içindeki ganimet yere düşecek. Zayıf noktaları bacak eklemleri ve konteyner kilitleri olarak planlanıyor.</p><p>[[durum:plan]]</p></div>
+<div class="yigin"><h3>Vinç</h3><p>Limanın hareketsiz görünen parçası. Yaklaşıldığında uyanacak bir bölüm sonu düşmanı. Zayıf noktaları kumanda kabini ve halat makaraları olarak planlanıyor.</p><p>[[durum:plan]]</p></div></div></div></section>

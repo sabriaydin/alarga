@@ -38,14 +38,17 @@ def olcu(yol):
 
 
 def img(ad, alt, kok, sizes='100vw', hemen=False):
+    # -k küçük (1280), eksiz sayfa boyu (2560), -b büyütme penceresi (3840)
     w, h = olcu(os.path.join(C, 'gorsel', 'ekran', ad + '.webp'))
+    k = olcu(os.path.join(C, 'gorsel', 'ekran', ad + '-k.webp'))[0]
     y = f'{kok}gorsel/ekran/{ad}'
-    return f'<img src="{y}-k.webp" srcset="{y}-k.webp {w // 2}w, {y}.webp {w}w" sizes="{sizes}" width="{w}" height="{h}" alt="{E(alt)}"' + (' fetchpriority="high">' if hemen else ' loading="lazy" decoding="async">')
+    return f'<img src="{y}-k.webp" srcset="{y}-k.webp {k}w, {y}.webp {w}w" sizes="{sizes}" width="{w}" height="{h}" alt="{E(alt)}"' + (' fetchpriority="high">' if hemen else ' loading="lazy" decoding="async">')
 
 
 def sekil(ad, alt, yazi, sinif, kok):
+    buyuk = ad + ('-b' if os.path.exists(os.path.join(C, 'gorsel', 'ekran', ad + '-b.webp')) else '')
     boy = '(max-width: 700px) 92vw, ' + {'g4': '400px', 'g12': '1240px'}.get(sinif, '620px')
-    return (f'<figure{f" class={chr(34)}{sinif}{chr(34)}" if sinif else ""}><button type="button" class="buyut" data-buyuk="{kok}gorsel/ekran/{ad}.webp" aria-label="Büyüt: {E(yazi or alt)}">'
+    return (f'<figure{f" class={chr(34)}{sinif}{chr(34)}" if sinif else ""}><button type="button" class="buyut" data-buyuk="{kok}gorsel/ekran/{buyuk}.webp" aria-label="Büyüt: {E(yazi or alt)}">'
             f'{img(ad, alt, kok, boy)}</button>' + (f'<figcaption>{E(yazi)}</figcaption>' if yazi else '') + '</figure>')
 
 

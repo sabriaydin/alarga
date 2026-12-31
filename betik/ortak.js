@@ -58,7 +58,11 @@
       const acik = dugmeler.filter(d => d.offsetParent);
       no = (n + acik.length) % acik.length;
       const g = acik[no].querySelector('img');
-      resim.src = acik[no].dataset.buyuk;
+      // Sayfadaki görüntü hemen gösterilir, tam boyu hazır olunca yerine geçer
+      const tam = new Image(), hedef = acik[no].dataset.buyuk;
+      resim.src = g.currentSrc || g.src;
+      tam.src = hedef;
+      tam.decode().then(() => { if (acik[no]?.dataset.buyuk === hedef) resim.src = hedef; }, () => {});
       resim.alt = g.alt;
       yazi.textContent = acik[no].closest('figure')?.querySelector('figcaption')?.textContent || g.alt;
     };

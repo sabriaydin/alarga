@@ -9,12 +9,12 @@
   const menu = v => { document.body.classList.toggle('menu-acik', v); ac.setAttribute('aria-expanded', v); ac.textContent = v ? 'Kapat' : 'Menü'; };
   ac.addEventListener('click', () => menu(!document.body.classList.contains('menu-acik')));
   addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('menu-acik')) { menu(false); ac.focus(); } });
-  matchMedia('(min-width: 861px)').addEventListener('change', () => menu(false));
+  matchMedia('(min-width: 961px)').addEventListener('change', () => menu(false));
 
   // Manometre: çivi tabancasının göstergesi, sayfadaki yeri gösterir
   const saat = document.querySelector('.saat'), ust = document.querySelector('.ust-ust'), gun = document.querySelector('.gun');
   const gunResim = gun ? sec('img', gun) : [], gunYazi = gun ? sec('article', gun) : [], perde = gun && gun.querySelector('.gun-perde');
-  const PERDE = ['#aeb4b3', '#6d5a3c'];
+  const PERDE = ['#aeb4b3', '#4a5563'];
   let bekliyor = false;
   function kaydir() {
     bekliyor = false;

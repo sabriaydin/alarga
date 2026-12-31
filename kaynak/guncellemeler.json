@@ -1,5 +1,62 @@
 [
   {
+    "no": "14", "baslik": "Adaya ilk adım", "tarih": "2026-12-31", "konu": "dunya", "durum": "surer",
+    "ozet": "Dört biyom ilk kez yan yana: donmuş gölden petrol kuyularına uzanan bir şerit yürünerek gezilebiliyor.",
+    "metin": "Deneme alanı 0,8 × 1,7 kilometredir. Oyuncu ilerledikçe çevresindeki arazi arka planda yüklenir, uzaktaki parçalar sade görüntüyle durur. Birbirinden 1,4 kilometre uzaktaki iki oyuncuyla sınandı ve eksik zemin görülmedi.",
+    "maddeler": {
+      "Eklendi": ["Kar, orman, çayır ve çöl; aralarında doğal geçişler", "Nehir, donmuş göl, kaya dağları ve her biyomun kendi bitkileri", "Yükleme ekranı olmadan, parça parça yüklenen arazi", "Uzaktan görünen adanın tamamı", "Her parçanın değişikliklerini ayrı tutan dünya kaydı"],
+      "Sürüyor": ["Alanda henüz makine, bina ve köprü yoktur. Sınırları geçicidir.", "Karda ve çölde de şimdilik yağmur yağar."]
+    },
+    "gorseller": [
+      ["ada-sinir", "Yeşil çayırdan yükselen karlı dağ", "Çayırdan kara geçiş"],
+      ["ada-col-kaya", "Çölün ortasında yatay katmanlı kızıl kaya dağı", "Çöl"],
+      ["ada-gol", "Donmuş gölün buzu ve arkasındaki karlı dağ", "Donmuş göl"],
+      ["ada-kopru", "Geniş nehir, kıyısında ladinler ve çayır", "Nehir"]
+    ]
+  },
+  {
+    "no": "13", "baslik": "Adanın haritası", "tarih": "2026-12-30", "konu": "dunya", "durum": "surer",
+    "ozet": "İlk haritanın çizimi tamamlandı: 3 × 3 kilometrelik dağlık bir ada, dört biyom ve on dört yer.",
+    "metin": "G tuşu basılı tutulunca büyük harita açılır, bırakılınca kapanır. Harita oyuncuları, bölgelerin tehlikesini ve inşaya kapalı alanları gösterir. Aynı çizim Dünya sayfasında da incelenebilir.",
+    "maddeler": {
+      "Eklendi": ["Kıyıları, dağları, nehri ve yollarıyla ada çizimi", "Büyük harita ekranı ve tekerlekle yakınlaştırma", "İnşaya kapalı alan kuralı"],
+      "Sürüyor": ["Haritadaki yerlerin binaları adaya sırayla yerleştirilecek."]
+    },
+    "gorseller": [
+      ["ekran-harita", "Oyundaki büyük harita ekranı: ada çizimi ve işaretlerin açıklaması", "Büyük harita"]
+    ]
+  },
+  {
+    "no": "12", "baslik": "Hava ve gün döngüsü", "tarih": "2026-12-30", "konu": "dunya", "durum": "surer",
+    "ozet": "Oyunda artık sabah olur, yağmur başlar ve gece çöker. Altı hava durumu birbirini izler.",
+    "metin": "Bir gün 60 dakikadır: 40 dakika gündüz, 20 dakika gece. Yağmur ve fırtına makinelerin görüşünü kısaltır, oyuncunun sesini bastırır. Hava ve saat ortak oyunda bütün oyuncularda aynıdır.",
+    "maddeler": {
+      "Eklendi": ["Açık, parçalı bulutlu, kapalı, yağmurlu, fırtınalı ve sisli hava", "Durumlar arasında 45 saniyelik geçiş", "Hareket eden güneş ve ay, gün doğumu ve gün batımı", "Yağmur, çatıya vuran yağmur, rüzgâr ve gök gürültüsü sesleri", "Fırtınada şimşek"],
+      "Sürüyor": ["Kar yağışı henüz yoktur.", "Sürelerin ve görüş değerlerinin ayarı sürmektedir."]
+    },
+    "gorseller": [
+      ["hava-rihtim-firtina", "Fırtınada, yağmur altındaki konteyner sokağı", "Fırtına"],
+      ["hava-rihtim-sabah", "Sabah güneşinde konteyner sokağı ve rıhtım vinci", "Açık bir sabah"],
+      ["hava-batim", "Ladin ormanının ardında gün batımı", "Gün batımı"],
+      ["hava-sis", "Sisli havada yalnızca yakındaki ağaç seçiliyor", "Sis"]
+    ]
+  },
+  {
+    "no": "11", "baslik": "Ana menü ve ekranlar", "tarih": "2026-12-30", "konu": "arayuz", "durum": "surer",
+    "ozet": "Oyun artık bir ana menüyle açılıyor. Çanta ile üretim ayrı ekranlara taşındı.",
+    "metin": "Ana menünün arkasında oyunun kendi modelleriyle kurulmuş bir gece kampı durur. Ayarlarda görüntü, grafik, ses ve kontroller ayrı bölümlerdedir; oyun tuşları değiştirilebilir.",
+    "maddeler": {
+      "Eklendi": ["Ana menü, yüklenme ekranı ve ipuçları", "Oynanış, kontrol, görüntü, grafik ve ses ayarları", "Türe göre süzülen çanta ve sandık ekranı", "Tarifleri, gereken malzemeyi ve üretim sırasını gösteren üretim ekranı", "Duraklatma menüsü"],
+      "Sürüyor": ["Ekranların görünümü denenmektedir, değişebilir."]
+    },
+    "gorseller": [
+      ["menu-ana", "Ana menünün arka planı: gece ormanda kulübe, kamp ateşi ve uzakta deniz feneri", "Ana menünün sahnesi"],
+      ["ekran-canta", "Çanta ekranı: solda eşyalar, sağda malzeme listesi", "Çanta"],
+      ["ekran-uretim", "Üretim ekranı: solda tarifler, sağda gereken malzeme ve üretim sırası", "Üretim"],
+      ["ekran-sandik", "Çanta ile sandığın yan yana açıldığı ekran", "Sandık"]
+    ]
+  },
+  {
     "no": "10", "baslik": "Boru tüfek", "tarih": "2026-12-30", "konu": "silah", "durum": "surer",
     "ozet": "İkinci silah: Forklift parçalarından yapılan, çift namlulu bir tüfek. Yakında güçlü, uzakta zayıf, sesi çok yüksek.",
     "metin": "Tüfeğin namlusu kırılır ve iki fişek elle yerleştirilir. Her atışta dokuz saçma çıkar. Sesi 45 metreden duyulduğu için çevredeki makineleri çeker.",
@@ -111,7 +168,7 @@
   },
   {
     "no": "02", "baslik": "Hacimsel sis", "tarih": "2026-12-30", "konu": "dunya", "durum": "var",
-    "ozet": "Sis bir perde değil, içinden ışık geçen gerçek bir hacim. Oyunun atmosferi bu denemeyle belirlendi.",
+    "ozet": "Sis bir perde değil, içinden ışık geçen gerçek bir hacim. Bugün altı hava durumundan biridir.",
     "metin": "Lamba ve makine ışıkları sisin içinde koni hâlinde görünür. Oyuncu bir makineyi çoğu zaman gövdesinden önce ışığından tanır. Görüntüler, sisin sınandığı basit deneme sahnesinden alınmıştır.",
     "maddeler": {
       "Eklendi": ["Işığın içinden geçtiği hacimsel sis", "Dört hava durumu: sissiz, hafif gündüz sisi, yoğun gündüz sisi ve yoğun gece sisi", "Yoğunluğu yer yer değişen, hareket eden sis kümeleri"]

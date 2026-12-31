@@ -6,8 +6,8 @@
     const B = {
       KeyW: 'İleri yürümek. Merdivende yukarı çıkmak.', KeyA: 'Sola yürümek.', KeyS: 'Geri yürümek. Geriye gitmek ileri gitmekten yavaştır.', KeyD: 'Sağa yürümek.',
       ShiftLeft: 'Basılı tutunca koşmak. İnşa ederken eşyayı hizalar. Koşu 12 metreden duyulur.', ControlLeft: 'Eğilmek. Eğilerek yürümek ses çıkarmaz.', Space: 'Zıplamak.',
-      KeyE: 'Kullanmak ve almak. Sandık, varil ve palet aramak için basılı tutulur.', KeyR: 'Silahı doldurmak. İnşa kipinde parçayı döndürmek.', Tab: 'Çantayı açmak ve kapatmak.', KeyB: 'İnşa kipini açmak ve kapatmak.', KeyX: 'İnşa kipinde bakılan parçayı sökmek. 1,2 saniye basılı tutulur.',
-      F2: 'Arkadaş davet listesini açmak.', F3: 'Oyundayken gelen daveti kabul etmek.', F4: 'Oyundayken gelen daveti reddetmek.', Escape: 'İmleci serbest bırakmak, açık pencereyi kapatmak.'
+      KeyE: 'Kullanmak ve almak. Sandık, varil ve palet aramak için basılı tutulur.', KeyR: 'Silahı doldurmak. İnşa kipinde parçayı döndürmek.', Tab: 'Çantayı açmak ve kapatmak.', KeyQ: 'Üretim ekranını açmak ve kapatmak.', KeyG: 'Büyük haritayı açmak. Basılı tutulur, bırakılınca harita kapanır.', KeyB: 'İnşa kipini açmak ve kapatmak.', KeyX: 'İnşa kipinde bakılan parçayı sökmek. 1,2 saniye basılı tutulur.',
+      F2: 'Arkadaş davet listesini açmak.', F3: 'Oyundayken gelen daveti kabul etmek.', F4: 'Oyundayken gelen daveti reddetmek.', Escape: 'Duraklatma menüsünü açmak, açık pencereyi kapatmak.'
     };
     ['Temel', 'Duvar', 'Kapılı duvar', 'Pencereli duvar', 'Kapı', 'Tavan', 'Sandık', 'Tezgâh'].forEach((a, i) => { B['Digit' + (i + 1)] = ['Çivi tabancasını ele almak. ', 'Boru tüfeği ele almak. '][i] ?? ''; B['Digit' + (i + 1)] += `İnşa kipinde ${a.toLocaleLowerCase('tr')} seçmek.`; });
     const S = [

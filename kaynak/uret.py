@@ -9,7 +9,7 @@ AYLAR = 'Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kası
 E = lambda t: html.escape(t, quote=True)
 oku = lambda *y: open(os.path.join(K, *y), encoding='utf-8').read()
 NOTLAR, SURUM = json.loads(oku('guncellemeler.json')), json.loads(oku('surum.json'))
-KONU = dict(makine='Makineler', us='Üs ve üretim', silah='Silahlar', dunya='Dünya', ag='Ortak oyun')
+KONU = dict(makine='Makineler', us='Üs ve üretim', silah='Silahlar', dunya='Dünya', arayuz='Arayüz', ag='Ortak oyun')
 DURUM = dict(var='Oyunda', surer='Üzerinde çalışılıyor', plan='Planlanıyor')
 
 REHBER = [
@@ -110,7 +110,7 @@ def sayfa(dosya, meta, govde):
 
     def bag(ad, metin, sinif=''):
         return f'<a href="{kok}{ad}"{f" class={chr(34)}{sinif}{chr(34)}" if sinif else ""}' + (' aria-current="page"' if etkin == ad else '') + f'>{metin}</a>'
-    menu = bag('oyun.html', 'Oyun') + bag('makineler.html', 'Makineler') + bag('rehber/index.html', 'Rehber') + bag('galeri.html', 'Görseller') + bag('guncellemeler.html', 'Güncellemeler') + bag('indir.html', 'İndir', 'dugme')
+    menu = bag('oyun.html', 'Oyun') + bag('dunya.html', 'Dünya') + bag('makineler.html', 'Makineler') + bag('rehber/index.html', 'Rehber') + bag('galeri.html', 'Görseller') + bag('guncellemeler.html', 'Güncellemeler') + bag('indir.html', 'İndir', 'dugme')
     adres = SITE + ('' if dosya == 'index.html' else dosya.replace('index.html', ''))
     tam = 'Alarga: Açık dünya hayatta kalma oyunu' if dosya == 'index.html' else f'{baslik} | Alarga'
 
@@ -175,7 +175,7 @@ def sayfa(dosya, meta, govde):
 <link rel="alternate" type="application/atom+xml" title="Alarga güncelleme notları" href="{kok}guncellemeler.xml">
 <link rel="preload" href="{kok}yazi/AlargaSablon.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="{kok}stil/site.css">
-<noscript><style>.menu-ac,.saat,.suzgec,.doner{{display:none!important}}@media(max-width:860px){{.ust{{position:static}}.ust .kab{{flex-wrap:wrap}}.ust nav{{position:static;height:auto;visibility:visible;opacity:1;flex:1 0 100%}}}}</style></noscript>
+<noscript><style>.menu-ac,.saat,.suzgec,.doner{{display:none!important}}@media(max-width:960px){{.ust{{position:static}}.ust .kab{{flex-wrap:wrap}}.ust nav{{position:static;height:auto;visibility:visible;opacity:1;flex:1 0 100%}}}}</style></noscript>
 {veri}</head>
 <body class="{vakit}">
 <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -184,7 +184,7 @@ def sayfa(dosya, meta, govde):
 {govde.strip()}
 </main>
 <footer class="alt"><div class="kab"><div class="yigin"><a class="marka" href="{kok}index.html">Alarga</a><p>Açık dünya hayatta kalma oyunu. Keşfet, lootla, üssünü kur, canavarlarla savaş.</p></div>
-<ul><li><a href="{kok}oyun.html">Oyun hakkında</a></li><li><a href="{kok}makineler.html">Makineler</a></li><li><a href="{kok}galeri.html">Görseller</a></li><li><a href="{kok}guncellemeler.html">Güncelleme notları</a></li><li><a href="{kok}indir.html">İndir</a></li></ul>
+<ul><li><a href="{kok}oyun.html">Oyun hakkında</a></li><li><a href="{kok}dunya.html">Dünya</a></li><li><a href="{kok}makineler.html">Makineler</a></li><li><a href="{kok}galeri.html">Görseller</a></li><li><a href="{kok}guncellemeler.html">Güncelleme notları</a></li><li><a href="{kok}indir.html">İndir</a></li></ul>
 <ul><li><a href="{kok}rehber/baslangic.html">İlk adımlar</a></li><li><a href="{kok}rehber/kontroller.html">Kontroller</a></li><li><a href="{kok}rehber/silahlar.html">Silahlar</a></li><li><a href="{kok}rehber/insa.html">Üs kurmak</a></li><li><a href="{kok}rehber/index.html">Bütün rehberler</a></li></ul>
 <ul><li><a href="https://github.com/sabriaydin/alarga/issues">Hata veya öneri bildir</a></li><li><a href="{kok}guncellemeler.xml">Haber akışı (Atom)</a></li><li><a href="{kok}yasal.html">Gizlilik ve telif</a></li></ul>
 <p class="ince">Alarga geliştirme aşamasındadır. Görüntüler geliştirme sürümünden alınmıştır, içerik ve sayısal değerler değişebilir. Bu site çerez kullanmaz.<br>© 2026 Alarga. Bütün hakları saklıdır.</p></div></footer>

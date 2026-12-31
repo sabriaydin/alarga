@@ -55,7 +55,7 @@ button { font: inherit; color: inherit; }
 .ust nav a:not(.dugme)::after { content: ""; position: absolute; left: 0; right: 0; bottom: .2rem; height: 3px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .3s var(--yumusak); }
 .ust nav a:hover::after, .ust nav a[aria-current]::after { transform: scaleX(1); }
 .menu-ac { display: none; margin-left: auto; background: none; border: 1px solid currentColor; padding: .5rem 1rem; cursor: pointer; min-height: 44px; }
-@media (max-width: 860px) {
+@media (max-width: 960px) {
   .menu-ac { display: block; }
   .ust nav { position: absolute; top: 100%; left: 0; right: 0; height: calc(100dvh - 4.25rem); background: #0c121a; color: #e9e6db; flex-direction: column; align-items: flex-start; gap: 0; padding: 1.5rem clamp(1.15rem, 4vw, 3rem); visibility: hidden; opacity: 0; transition: opacity .2s, visibility .2s; overflow: auto; }
   .ust nav a:not(.dugme) { font: 400 1.7rem/1.2 var(--sablon); padding: 1rem 0; }
@@ -381,6 +381,29 @@ details p { padding-bottom: 1.3rem; color: var(--yazi2); }
 }
 
 @media (max-width: 700px) { .tablo .durum { white-space: normal; } }
+
+/* ---------- Dünya ---------- */
+.harita-kutu { display: grid; grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr); gap: clamp(1.5rem, 3vw, 3rem); align-items: start; }
+.harita { position: relative; }
+.harita img { display: block; width: 100%; height: auto; }
+.harita a { position: absolute; translate: -50% -50%; width: 30px; height: 30px; display: grid; place-items: center; color: #fff; text-decoration: none; --r: #cfe0ff; }
+.harita a::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--r); border: 2px solid #0c121a; box-shadow: 0 0 0 1px rgb(255 255 255 / .6); transition: transform .2s; }
+.harita a:hover::before, .harita a[aria-current]::before { transform: scale(1.5); }
+.harita .t1 { --r: #7bd36a; } .harita .t2 { --r: #f2a33a; } .harita .t3 { --r: #ff5a48; }
+.harita span { position: absolute; top: 26px; white-space: nowrap; font-size: .92rem; font-weight: 600; line-height: 1.2; text-shadow: 0 0 3px #000, 0 0 6px #000, 0 1px 2px #000; }
+.harita .ust-ad span { top: auto; bottom: 26px; } .harita .sag span { top: 6px; left: 28px; } .harita .sol span { top: 6px; right: 28px; }
+.harita a[aria-current] { z-index: 1; }
+.deneme { position: absolute; border: 2px dashed #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / .35), inset 0 0 0 1px rgb(0 0 0 / .35); pointer-events: none; }
+.isaretler { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .9rem; font-size: .95rem; }
+.isaretler li::before { content: ""; display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; background: var(--r); margin-right: .5rem; vertical-align: -.05rem; }
+.isaretler li:last-child::before { border-radius: 0; background: none; border: 2px dashed currentColor; }
+.harita-bilgi p { margin-top: .6rem; min-height: 3.2em; } .harita-bilgi dl { margin-top: 1rem; }
+[id^="yer-"], #harita, #hava { scroll-margin-top: 5rem; }
+.havalar { margin-top: 1.2rem; }
+.havalar.tek figure { display: none; } .havalar.tek figure.etkin { display: block; grid-column: 1 / -1; }
+.havalar.tek figcaption { display: none; }
+@media (max-width: 860px) { .harita-kutu { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 700px) { .harita span { display: none; } .harita a[aria-current] span { display: block; } .harita a::before { width: 11px; height: 11px; } }
 
 /* ---------- Yazdırma ---------- */
 @media print { .ust, .alt, .saat, .sis, .sonraki, .belge > aside, .dugmeler { display: none !important; } body { background: #fff; color: #000; } .belge { display: block; } }
